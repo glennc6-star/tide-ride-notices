@@ -1,0 +1,1362 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-06T08:21:33-06:00",
+ "source_week": {
+  "week": 48,
+  "year": 2026,
+  "posted": "2026-12-02",
+  "file": "lnm0848g2026.pdf",
+  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf"
+ },
+ "asOf": "2026-12-06",
+ "feedUpdated": "Dec 6, 2026, about 8:15 AM CT",
+ "lnm": {
+  "week": 48,
+  "date": "2026-12-02",
+  "label": "LNM Week 48, Dec 2, 2026",
+  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+  "district": "Heartland (Gulf) District, formerly Eighth District"
+ },
+ "msiUrl": "https://navcen.uscg.gov/msi",
+ "lnmListUrl": "https://navcen.uscg.gov/local-notices-to-mariners",
+ "covered": [
+  "pensacola",
+  "dauphin",
+  "mobile",
+  "horn",
+  "pasc",
+  "os",
+  "biloxi",
+  "gulfport",
+  "bsl",
+  "grand"
+ ],
+ "items": [
+  {
+   "uids": [
+    59515
+   ],
+   "regions": [
+    "pasc",
+    "horn",
+    "grand"
+   ],
+   "cat": "Dredging",
+   "sev": "high",
+   "title": "Dredge pipeline blocks Pascagoula Channel at Ingalls",
+   "what": "Dredge General Bradley is working near Pier 4 on the east side of Ingalls Shipyard, 24 hours a day. A floating hose and pipeline crosses the Pascagoula Channel east to west and blocks it. The pipeline is marked and lighted and a tug helps with traffic.",
+   "tip": "Slow down. Call the work boats on VHF 13 or 72 about an hour ahead to set up a safe pass. Check before you run this channel, especially at night.",
+   "where": "Pascagoula Channel, by Ingalls Shipyard Pier 4",
+   "when": "Dec 3 to Dec 6, 2026 (the feed lists it through Dec 7)",
+   "start": "2026-12-03",
+   "end": "2026-12-07",
+   "feed_end": {
+    "59515": "2026-12-07"
+   },
+   "id": "n1",
+   "src": {
+    "label": "NAVCEN live notice feed (posted after LNM Week 48; expect it in Week 49)",
+    "url": "https://navcen.uscg.gov/msi",
+    "inLnm48": false,
+    "inLnm": false
+   },
+   "official": [
+    "Pascagoula Channel - Dredge Operation --- From: 2026-12-03 To: 2026-12-06 --- Dredging operations will be conducted near Pier 4 on the east side of Ingalls Shipyard, adjacent to the Pascagoula Channel. Work will be conducted 24-hours a day, 7-days a week. On-scene vessels and equipment will include the Dredge GENERAL BRADLEY, T/V DOUGLAS B., T/V CAPT. BRENNAN, and Crew Boat YELLOWEDGE. A temporary floating rubber hose and pipeline system will cross the Pascagoula Channel from east to west, blocking the channel. The pipeline will be marked and lighted during operations, with a tug available to assist with traffic coordination, as needed. Vessels should contact the project vessels one hour in advance to coordinate passing arrangements. Mariners transiting the area are urged to transit with caution and at their slowest safe speed to minimize wake. VHF-FM Channel: 13 and 72, POC: (419) 541-0153"
+   ]
+  },
+  {
+   "uids": [
+    59092,
+    59418
+   ],
+   "regions": [
+    "horn",
+    "pasc",
+    "os",
+    "grand"
+   ],
+   "cat": "Hazard",
+   "sev": "high",
+   "title": "Crashed plane wreckage, not marked, north of Horn Island",
+   "what": "A Cessna went down in the Mississippi Sound on Nov 24. The wreck is not marked and there may be debris in the water.",
+   "tip": "Stay away from the area. Do not touch or move wreckage. Report it to the FAA at (769) 226-0318 or Coast Guard Sector Mobile at (251) 266-5888 or VHF 16.",
+   "where": "About 30-15.9N 088-35.5W, north of Horn Island",
+   "when": "Crash Nov 24. Listed through Dec 16, 2026",
+   "start": "2026-11-24",
+   "end": "2026-12-16",
+   "feed_end": {
+    "59092": "2026-12-09",
+    "59418": "2026-12-16"
+   },
+   "id": "n2",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mississippi Sound - Downed Aircraft --- Reported: 2026-11-24 --- A Cessna aircraft has been reported downed in updated approximate position 30-15-54.0N 088-35-30.0W, on November 24, 2026. The downed aircraft is reportedly not marked. Mariners are urged to avoid this area.",
+    "Mississippi Sound - Downed Aircraft --- Reported: 2026-11-24 --- Mariners operating in the vicinity of the recent Cessna airplane crash that occurred on the Mississippi Sound on November 24, 2026, may encounter aircraft wreckage or debris associated with this incident. The reported location of the crash occurred north of Horn Island, at approximate position 30-15-54.0N 088-35-30.0W. Individuals who observe or locate suspected wreckage are requested to report the finding to the Federal Aviation Administration, at (769) 226-0318. When making a report, individuals may provide the location of the item, a description of the wreckage or debris, the time observed, and any other relevant information that may assist responding agencies. Do not handle, move, or remove suspected aircraft wreckage or debris unless directed by a responding authority. Concerned parties should contact the U.S. Coast Guard Sector Mobile Command Center, at (251) 266-5888, or on VHF-FM Channel 16."
+   ]
+  },
+  {
+   "uids": [
+    39553
+   ],
+   "regions": [
+    "os",
+    "biloxi",
+    "gulfport",
+    "bsl"
+   ],
+   "cat": "Dredging",
+   "sev": "med",
+   "title": "Dredge working Deer Island to Henderson Point",
+   "what": "Dredge Crew Compass is working in the Mississippi Sound and nearby channels, 24 hours a day. Floating and submerged pipelines and anchor wires can restrict where you can go.",
+   "tip": "Go slow, expect a limited area to pass, and set up passing on VHF 13 or 16 first.",
+   "where": "Mississippi Sound, from Deer Island to Henderson Point",
+   "when": "Mar 30, 2026 to May 24, 2027",
+   "start": "2026-03-30",
+   "end": "2027-05-25",
+   "feed_end": {
+    "39553": "2027-05-25"
+   },
+   "id": "n3",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mississippi Sound - Dredge Operation --- From: 2026-03-30 To: 2027-05-24 --- Dredging operations will be conducted from Deer Island to Henderson Point in the Mississippi Sound and adjacent navigation channels. Work will take place 24-hours a day, 7-days a week. On-scene vessels and equipment will include the Dredge CREW COMPASS, barges, pipeline, and support craft. Operations may restrict navigation due to the presence of floating and submerged pipelines, anchor wires, and limited maneuverability of the dredging equipment. Vessels are requested to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made. VHF-FM Channels: 13 and 16, POC: (904) 334-0893"
+   ]
+  },
+  {
+   "uids": [
+    57532
+   ],
+   "regions": [
+    "os",
+    "biloxi",
+    "horn",
+    "pasc"
+   ],
+   "cat": "Dredging",
+   "sev": "med",
+   "title": "Dredging and breakwater work at Deer Island (Biloxi East Channel)",
+   "what": "Cutterhead dredge, tenders, barges and a lighted floating pipeline are working near the Biloxi East Channel for the Deer Island restoration project, 24 hours a day. Equipment is parked in the work area outside the channel.",
+   "tip": "Slow down and check in with the M/V Pine Bluff on VHF 13 or 16 before you go through.",
+   "where": "Mississippi Sound near Biloxi East Channel / Deer Island",
+   "when": "Nov 3, 2026 to May 2, 2027",
+   "start": "2026-11-03",
+   "end": "2027-05-03",
+   "feed_end": {
+    "57532": "2027-05-03"
+   },
+   "id": "n4",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Biloxi East Channel - Mississippi Sound - Dredge and Breakwater Operation --- To: 2026-11-03 To: 2027-05-02 --- Dredging and breakwater construction will be conducted in the Mississippi Sound near the Biloxi East Channel for the Deer Island Ecosystem Restoration Project. Operations will be conducted 24-hours a day, 7-days a week. On-scene vessels will include a hydraulic cutter suction dredge, two dredge tenders, a marsh buggy, a supply barge, the M/V PINE BLUFF, spud barges, anchor barges, a survey vessel, and lighted and marked floating pipeline. Vessels and equipment will be staged in the project area and outside of the channel. Mariners are urged to transit the area with caution and at their slowest safe speed after coordinating with the M/V PINE BLUFF. VHF-FM Channels: 13 and 16"
+   ]
+  },
+  {
+   "uids": [
+    57631
+   ],
+   "regions": [
+    "os",
+    "biloxi",
+    "horn",
+    "pasc"
+   ],
+   "cat": "Dredging",
+   "sev": "med",
+   "title": "Dredge Coastal Rose pumping to Deer Island fill areas",
+   "what": "Dredge Coastal Rose is moving dredged material through floating and submerged pipeline to areas off the south and east tips of Deer Island, 24 hours a day.",
+   "tip": "Slow down, watch for pipeline, and check with the work boats on VHF 13, 16, 69 or 74.",
+   "where": "Mississippi Sound near Biloxi East Channel and Deer Island",
+   "when": "Nov 10, 2026 to Feb 28, 2027",
+   "start": "2026-11-10",
+   "end": "2027-03-01",
+   "feed_end": {
+    "57631": "2027-03-01"
+   },
+   "id": "n5",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Biloxi East Channel - Mississippi Sound - Dredge and Disposal Operation --- From: 2026-11-10 To: 2027-02-28 --- Dredging and disposal operations will be conducted in the Mississippi Sound near the Biloxi East Channel and Deer Island. Operations will be conducted 24-hours a day, 7-days a week. The Dredge COASTAL ROSE will conduct dredging operations in the project area. Dredged material will be transported via floating and submerged pipeline to fill and rehabilitation areas located off the southern and eastern tips of Deer Island. On-scene vessels and equipment will include barges, tug boats, crew boats, floating pipeline, submerged pipeline, and additional construction equipment. Vessels, pipeline, and equipment will be staged in or near the project area and outside of the channel. Mariners are urged to transit the area with caution and at their slowest safe speed after coordinating with the on-scene project vessels. VHF-FM Channels: 13 ,16, 69 and 74, POC: (985) 960-2819"
+   ]
+  },
+  {
+   "uids": [
+    59067
+   ],
+   "regions": [
+    "pasc"
+   ],
+   "cat": "Bridge work",
+   "sev": "med",
+   "title": "I-10 bridge repair over the Pascagoula River",
+   "what": "MDOT is doing emergency repairs on the I-10 bridge. Expect barges, cranes and pile driving west of the main channel. The nearby boat ramp may have delays or limited access.",
+   "tip": "Run at a safe speed, keep a lookout, and follow directions from crews on scene. Barges show lights at night.",
+   "where": "I-10 bridge over the Pascagoula River, near Pascagoula",
+   "when": "Nov 25, 2026 to May 15, 2027",
+   "start": "2026-11-25",
+   "end": "2027-05-16",
+   "feed_end": {
+    "59067": "2027-05-15"
+   },
+   "id": "n6",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Pascagoula River – Bridge Repair --- From: 2026-11-25 To: 2027-05-15 --- The Mississippi Department of Transportation (MDOT) plans to conduct emergency structural repair work on the Interstate 10 Bridge over the Pascagoula River near Pascagoula, Mississippi. The repairs are necessary to stabilize damaged bridge supports. Work is expected to include the use of construction barges, cranes, and pile-driving equipment near the bridge. The construction activity will occur near the bridge structure and west of the main navigable channel. Mariners should expect construction-related vessel activity in the area and are urged to transit at a safe speed, maintain a proper lookout, and comply with any directions provided by on-scene personnel. Boat Ramp Impact: The nearby boat ramp and its associated access area may be impacted by construction activity, including possible temporary access restrictions, congestion, or delays. Recreational boaters should plan accordingly and use caution when operating near the work site. All construction barges will display required lighting in accordance with applicable federal navigation rules during nighttime operations and periods of reduced visibility. Additional navigational information, including specific construction dates, operating hours, and any channel or waterway restrictions, will be provided through the Local Notice to Mariners and Broadcast Notice to Mariners, as appropriate. For additional information, mariners can contact the U.S. Coast Guard Sector Mobile Command Center at (251) 266-5888 or on VHF-FM Channel 16."
+   ]
+  },
+  {
+   "uids": [
+    55930
+   ],
+   "regions": [
+    "horn"
+   ],
+   "cat": "Keep out",
+   "sev": "med",
+   "title": "Safety zone around anchored tanker at Pascagoula Anchorage",
+   "what": "The Coast Guard set a no-entry zone, 1,000 meters (about 0.6 mile) in every direction, around the tanker M/T Kalahari while she is anchored for repairs.",
+   "tip": "Do not enter without Coast Guard permission (VHF 16 or (251) 266-5888).",
+   "where": "30-05.5N 088-25.0W, Gulf side south of Horn Island",
+   "when": "Oct 28 to Dec 27, 2026",
+   "start": "2026-10-28",
+   "end": "2026-12-28",
+   "feed_end": {
+    "55930": "2026-12-28"
+   },
+   "id": "n7",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Gulf of America - Pascagoula Anchorage - Safety Zone --- From: 2026-10-28 To: 2026-12-27 --- The U.S. Coast Guard has established a temporary Safety Zone in the Pascagoula Anchorage in the Gulf of America for the M/T KALAHARI while the vessel conducts repairs at anchorage. The Safety Zone encompasses all navigable waters from surface to bottom within a 1,000 meter radius of position 30-05-31.98N 088-24-57.48W. The Safety Zone will be enforced while the M/T KALAHARI is anchored at the above location. Entry into this zone by vessels or persons is prohibited unless specifically authorized by the U.S. Coast Guard Captain of the Port Mobile or the Captain of the Port’s designated representative. Mariners seeking permission to enter the Safety Zone may contact the U.S. Coast Guard on VHF-FM Channel 16 or by telephone at (251) 266-5888. Concerned parties may report any hazardous conditions to the U.S. Coast Guard Sector Mobile Command Center at (251) 266-5888 or Waterways Management Division at (251) 382-8653."
+   ]
+  },
+  {
+   "uids": [
+    28890
+   ],
+   "regions": [
+    "horn"
+   ],
+   "cat": "Buoy",
+   "sev": "info",
+   "title": "Yellow research buoy at Horn Island Pass",
+   "what": "A lighted yellow research buoy (ODAS) sits at the pass. It is only 3.9 feet tall and flashes yellow at night.",
+   "tip": "Watch for it at night and stay clear.",
+   "where": "30-11.7N 088-32.6W, Horn Island Pass",
+   "when": "Since Sep 24, 2025, listed through 2029",
+   "start": "2025-09-24",
+   "end": "2029-09-01",
+   "feed_end": {
+    "28890": "2029-09-01"
+   },
+   "id": "n8",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Gulf of America - Horn Island Pass - Research Buoy --- Established: 2025-09-24 --- A lighted yellow Ocean Data Acquisition System (ODAS) research buoy will be established in position 30-11-42.5N 088-32-38.8W. The buoy is 3.9 ft tall and features a flashing yellow light at night (Fl(5)Y 20s). Mariners are urged to transit the area with caution."
+   ]
+  },
+  {
+   "uids": [
+    56773,
+    56774
+   ],
+   "regions": [
+    "horn"
+   ],
+   "cat": "Proposed change",
+   "sev": "info",
+   "title": "Proposed change to Horn Island Pass range lights",
+   "what": "The Coast Guard proposes narrowing the viewing angle of the front and rear range lights at Horn Island Pass. Public comments are open.",
+   "tip": "Nothing changes yet. If you use the range lights, you can comment.",
+   "where": "Horn Island Pass Entrance Range",
+   "when": "Comments until Dec 15, 2026",
+   "start": "2026-10-21",
+   "end": "2026-12-16",
+   "feed_end": {
+    "56773": "2026-12-15",
+    "56774": "2026-12-15"
+   },
+   "id": "n9",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "In order to provide a more efficient and effective Aids to Navigation signal, the Coast Guard is proposing the following Aids to Navigation Change: Change Horn Island Pass Entrance Range Front Light (LLNR-7895) in position 30-12-49.988N/088-30-19.688W, from showing Fl W 2.5s, 26ft, visible 2° each side of rangeline to show Fl W 2.5s, 26ft, Night: visible 1.5° each side of rangeline. Day: visible 1° each side of rangeline. Lighted throughout 24 hours. Comments will be taken until December 15, 2026. Please email comments regarding this proposal to: D08-SMB-District-LocalNoticeFeedback@uscg.mil",
+    "In order to provide a more efficient and effective Aids to Navigation signal, the Coast Guard is proposing the following Aids to Navigation Change: Change Horn Island Pass Entrance Range Rear Light (LLNR-7900) in position 30-13-27.309N/088-29-42.260W, from showing Iso W 6s, 94ft, skeleton tower on piles, visible 2° each side of range line to show Iso W 6s, 94ft, skeleton tower on piles, Night: visible 1.5° each side of rangeline. Day: visible 1° each side of rangeline. Lighted throughout 24 hours. Comments will be taken until December 15, 2026. Please email comments regarding this proposal to: D08-SMB-District-LocalNoticeFeedback@uscg.mil"
+   ]
+  },
+  {
+   "uids": [
+    58939
+   ],
+   "regions": [
+    "gulfport"
+   ],
+   "cat": "Light change",
+   "sev": "info",
+   "title": "Ship Island Pass range front light will move",
+   "what": "After Jan 19, 2027 the Coast Guard will move the Ship Island Pass Entrance Range Front Light to a new spot, with a new light height and beam.",
+   "tip": "Update your chart notes before you run the pass at night after that date.",
+   "where": "Ship Island Pass Entrance Range",
+   "when": "After Jan 19, 2027",
+   "start": "2026-11-25",
+   "end": "2027-01-20",
+   "feed_end": {
+    "58939": "2027-01-19"
+   },
+   "id": "n10",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "The Coast Guard will make the following Aids to Navigation Change after January 19, 2027: Relocate Ship Island Pass Entrance Range Front Light (LLNR-9705) in position 30-12-09.263N/089-00-00.310W, from showing Q W, 39ft, skeleton tower on piles, day: visible 4° each side of range line. Night: visible all around higher intensity on range line to approximate position 30-12-41.521N/089-00-26.722W, showing Q W, 30ft, skeleton tower on piles, visible all around; higher intensity 1.5° each side of rangeline."
+   ]
+  },
+  {
+   "uids": [
+    48504,
+    50821
+   ],
+   "regions": [
+    "mobile",
+    "dauphin"
+   ],
+   "cat": "Dredging",
+   "sev": "med",
+   "title": "Two dredges in Mobile Channel and Mobile River",
+   "what": "Dredges Virginian and Baltimore are doing maintenance dredging 24 hours a day, from near the Cochrane Bridge down to Mobile Channel Light 49. They sit on four anchors and spuds, so they cannot move quickly. Parts of the channel are blocked while they work.",
+   "tip": "Set up your pass at least 1 hour ahead on VHF 13, 16 or 88. Go slow to keep your wake down.",
+   "where": "Mobile River and Mobile Channel, to Channel Light 49",
+   "when": "Jul 19, 2026 to Apr 12, 2027",
+   "start": "2026-07-19",
+   "end": "2027-04-13",
+   "feed_end": {
+    "48504": "2027-04-13",
+    "50821": "2027-04-13"
+   },
+   "id": "n11",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mobile River - Mobile Channel - Dredge Operation --- From: 2026-08-17 To: 2027-04-12 --- The Dredge VIRGINIAN will conduct maintenance dredging operations in the Mobile River and Mobile Channel starting approximately 900 ft south of the Cochrane Bridge in the Mobile Harbor to Mobile Channel Light 49 (LLNR-6510). Operations will be conducted 24-hours a day, 7-days a week. Dredged material will be hauled offshore to the Ocean Dredge Material Disposal Site (ODMDS) located south of Dauphin Island, AL. On-scene equipment and vessels will include dredge pipe, the Scows 4002, 6001, 6002, 6003, 6004, and BR8, the T/Vs ELIZABETH ANN, PATRICIA JEAN, AMY HERBERT, and COLONEL, the M/Vs MISS TAMI JO and MISS CATE, a fuel barge, a 200 ft by 60 ft crane barge, the Crew Boat SEA SUB, and the Survey Vessel MITCHELL. The dredge will operate on four anchors and on spuds, which will limit the dredge's maneuverability. Portions of the channel will be obstructed during dredging. Vessels should coordinate passing arrangements at least 1-hour in advance to allow equipment to be moved. Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. VHF-FM Channels: 13, 16, and 88, POC: (251) 957-6019",
+    "Mobile Channel - Dredge Operation --- From: 2026-07-19 To: 2027-04-12 --- The Dredge BALTIMORE will conduct maintenance dredging operations in the Mobile Channel from south of the McDuffie Coal Terminal to Mobile Channel Light 49 (LLNR-6510). Operations will be conducted 24-hours a day, 7-days a week. Dredged material will be hauled offshore to the Ocean Dredge Material Disposal Site (ODMDS) located south of Dauphin Island, AL. On-scene equipment and vessels will be staged along the channel and include dredge pipe, the Scows 4002, 6001, 6002, 6003, 6004, and BR8, the T/Vs ELIZABETH ANN, PATRICIA JEAN, AMY HERBERT, and COLONEL, the M/Vs MISS TAMI JO and MISS CATE, a fuel barge, a 200 ft by 60 ft crane barge, the Crew Boat SEA SUB, and the Survey Vessel MITCHELL. The dredge will operate on four anchors and on spuds, which will limit the dredge's maneuverability. Portions of the channel will be obstructed during dredging. Vessels should coordinate passing arrangements at least 1-hour in advance to allow equipment to be moved. Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. VHF-FM Channels: 13, 16, and 88, POC: (251) 957-6019"
+   ]
+  },
+  {
+   "uids": [
+    57996
+   ],
+   "regions": [
+    "mobile"
+   ],
+   "cat": "Dredging",
+   "sev": "med",
+   "title": "Dredge and pipeline in the Tensaw River near Pinto Island",
+   "what": "A dredge is working between the I-10 bridges and Polecat Bay, 24 hours a day. A floating and submerged pipeline runs along Pinto Island, near the USS Alabama.",
+   "tip": "Use extreme caution, go slow, and set up passing in advance (VHF 10, 13, 16, 69 or 74).",
+   "where": "Tensaw River, I-10 bridges to Polecat Bay",
+   "when": "Nov 25, 2026 to Feb 28, 2027",
+   "start": "2026-11-25",
+   "end": "2027-03-01",
+   "feed_end": {
+    "57996": "2027-03-01"
+   },
+   "id": "n12",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Tensaw River - Mobile Bay - Dredge Operation --- From: 2026-11-25 To: 2027-02-28 --- Dredging will be conducted between the I-10 Bridges in Mobile and Polecat Bay near the Tensaw River. The dredge and dredging equipment will be operating within or moored/staged in the general project area from Pinto Island to just north of the I-10 Bayway Bridge in the vicinity of Polecat Bay. Operations will be conducted 24-hours a day, 7-days a week. Dredge spoils will be transported by floating and submerged pipeline and placed within the Pinto Island Disposal Area. Subline will run parallel to Pinto Island near the U.S.S. ALABAMA. Additional on-scene vessels will include barges, tug boats, crew boats, and construction equipment. Mariners are urged to use extreme caution in the area, transit at their slowest safe speed to minimize wake, and coordinate passing arrangements in advance. VHF-FM Channels: 10, 13, 16, 69 and 74, POC: (985) 960-2708"
+   ]
+  },
+  {
+   "uids": [
+    9960
+   ],
+   "regions": [
+    "mobile"
+   ],
+   "cat": "Bridge work",
+   "sev": "med",
+   "title": "New Highway 98 / SR-16 bridge going up at Spanish River",
+   "what": "Pile driving, beam setting and demolition of the old bridge, with barges and work boats on scene, Monday to Saturday, 6 a.m. to 6 p.m.",
+   "tip": "Run slow to keep your wake down. VHF 16.",
+   "where": "Mouth of the Tensaw and Spanish Rivers, Mobile Bay",
+   "when": "Jan 29, 2025 to Feb 15, 2027",
+   "start": "2025-01-29",
+   "end": "2027-02-16",
+   "feed_end": {
+    "9960": "2027-02-16"
+   },
+   "id": "n13",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mobile Bay - Tensaw River - Spanish River - Bridge Construction --- From: 2025-01-29 To: 2027-02-15 --- Construction of the new eastbound SR-16 (HWY 98) bridge near the mouth of the Tensaw/Spanish River is in progress in Mobile Bay. Work will include pile driving, seawall installation, beam setting, false work support piling and westbound bridge demolition. Operations will take place from 6:00 a.m. to 6:00 p.m., Monday through Saturday. On-scene vessels will include the T/Vs MISS ALLI, MISS HALEY and KEITH JACOBSON, the Spud Barges KS561 and MCC1507, two crew boats, four deck barges, and a ringer barge. Mariners are requested to transit the area with caution and at their slowest safe speed to minimize wake. VHF-FM Channel: 16, POC: (334) 704-3314"
+   ]
+  },
+  {
+   "uids": [
+    58040
+   ],
+   "regions": [
+    "mobile"
+   ],
+   "cat": "Keep out",
+   "sev": "med",
+   "title": "Safety zone at 701 S. Royal St. on the Mobile River",
+   "what": "A fixed no-entry zone along the west bank around the M/V Ex Enterprise while she is dismantled. It does not include the federal channel.",
+   "tip": "Stay out of the zone. The Coast Guard does not expect an impact on traffic in the federal channel.",
+   "where": "Mobile River, west bank, 701 S. Royal St., Mobile",
+   "when": "Nov 9, 2026 to May 2030",
+   "start": "2026-11-09",
+   "end": "2030-05-02",
+   "feed_end": {
+    "58040": "2030-05-01"
+   },
+   "id": "n14",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mobile River Channel - Safety Zone --- From: 2026-11-09 To: May 2030 --- The Captain of the Port (COTP) Mobile is enforcing a fixed Safety Zone in accordance with 33 CFR 165.T08-1214 surrounding the M/V EX ENTERPRISE as the vessel is moored at a receiving facility located on the Mobile River at 701 South Royal Street, Mobile, AL. This Safety Zone is necessary to protect personnel, vessels, and the marine environment from hazards associated with a dismantling operation, including removal of hazardous and regulated materials, and continuous work activity on and around the hull. All navigable waters of the Mobile River along the RDB will be designated as a fixed moored Safety Zone and will be bound by the following coordinates: 30-40-34N 088-02-16W, 30-40-34N 088-02-13W, 30-40-18N 088-02-05W, 30-40-19N 088-02-16W and north along the shoreline to the point of origin. The Safety Zone does not include waters within the Mobile River Federal Channel; therefore, no impact to commercial vessel traffic is anticipated. This zone will be enforced for the duration of dismantling operations, and remain in effect until the COTP determines the area no longer presents safety concerns. The dismantlement project is expected to progress to a safe stage approximately May 2030. In the event this fixed moored Safety Zone is no longer needed before May 2030, mariners will be notified through a Marine Safety Information Bulletin (MSIB) or other appropriate means. No person may enter or remain in the zone unless authorized by the COTP or a designated representative. Those in the Safety Zone must comply with all lawful orders or directions given to them by the COTP or the COTP’s designated representative. To seek permission to enter, mariners can contact the COTP or the COTP’s representative on VHF-FM Channel 16."
+   ]
+  },
+  {
+   "uids": [
+    48057
+   ],
+   "regions": [
+    "mobile"
+   ],
+   "cat": "Construction",
+   "sev": "info",
+   "title": "Wharf construction at Choctaw Point container terminal",
+   "what": "Barges and pile driving on the west side of Mobile Channel next to McDuffie Coal Terminal, Monday to Saturday, about 7 a.m. to 5:30 p.m.",
+   "tip": "Keep at least 50 feet from work vessels and go slow. VHF 16.",
+   "where": "West edge of Mobile Channel, Choctaw Point",
+   "when": "Aug 1, 2026 to Dec 2028",
+   "start": "2026-08-01",
+   "end": "2028-12-31",
+   "feed_end": {
+    "48057": "2028-12-31"
+   },
+   "id": "n15",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mobile Channel - Dock Construction --- From: 2026-08-01 To: December 2028 --- Dock construction will be conducted at the Choctaw Point Container Terminal located along the western edge of the Mobile Channel. Work will consist of the demolition of existing structures, pile driving, and new wharf construction. Operations will take place from approximately 7:00 a.m. to 5:30 p.m., Monday through Saturday. Construction work will be performed from crane and deck barges adjacent to the McDuffie Coal Terminal. All barges will be serviced by an on-scene push-boat. Mariners are urged to use extreme caution when navigating the work area, maintain a minimum 50 ft clearance from all vessels, and transit at their slowest safe speed. VHF-FM Channel: 16, POC: (813) 393-8184 or (904) 422-9964"
+   ]
+  },
+  {
+   "uids": [
+    57604
+   ],
+   "regions": [
+    "mobile"
+   ],
+   "cat": "Shoaling",
+   "sev": "info",
+   "title": "Shoaling in the South Turning Basin",
+   "what": "The Corps of Engineers found shallower water near McDuffie, APM and Pinto Island. Ships turning there are limited to a 46 ft draft.",
+   "tip": "Mostly a ship issue. Small boats should still expect changing depths near the basin edges.",
+   "where": "Mobile River, South Turning Basin",
+   "when": "Reported Nov 2, 2026",
+   "start": "2026-11-02",
+   "end": "2027-05-01",
+   "feed_end": {
+    "57604": "2027-05-01"
+   },
+   "id": "n16",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mobile River - Mobile Channel - Draft Restrictions --- Reported: 2026-11-02 --- Recent soundings conducted by the U.S. Army Corps of Engineers, Mobile District, indicate areas of reduced depth in the South Turning Basin near McDuffie, APM, and Pinto Island. As a result, a draft limitation of 46 ft is now in effect for vessels turning in the South Turning Basin. The USACE will update on dredging in the South Turning Basin as information becomes available. Survey updates can be found at: https://www.arcgis.com/apps/dashboards/4b8f2ba307684cf597617bf1b6d2f85d#"
+   ]
+  },
+  {
+   "uids": [
+    56616
+   ],
+   "regions": [
+    "mobile"
+   ],
+   "cat": "Shoaling",
+   "sev": "info",
+   "title": "Shoaling in Theodore Ship Channel, dredging planned this winter",
+   "what": "The Corps of Engineers found shallower water and set a 37 ft draft limit for ships. The Corps plans to dredge the channel this winter.",
+   "tip": "Expect dredging gear in the channel later this winter.",
+   "where": "Theodore Ship Channel",
+   "when": "Reported Oct 19, 2026",
+   "start": "2026-10-19",
+   "end": "2027-02-01",
+   "feed_end": {
+    "56616": "2027-02-01"
+   },
+   "id": "n17",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Theodore Ship Channel - Draft Restrictions/Shoaling --- Reported: 2026-10-19 --- Recent soundings conducted by the U.S. Army Corps of Engineers, Mobile District, indicate areas of reduced depth in the Theodore Ship Channel. As a result, a draft limitation of 37 ft is now in effect for vessels transiting the Theodore Ship Channel. The USACE will be dredging the Theodore Ship Channel this winter. Survey updates can be found at: https://www.arcgis.com/apps/dashboards/4b8f2ba307684cf597617bf1b6d2f85d#"
+   ]
+  },
+  {
+   "uids": [
+    52598,
+    50591
+   ],
+   "regions": [
+    "dauphin",
+    "grand"
+   ],
+   "cat": "Construction",
+   "sev": "info",
+   "title": "Breakwater work at Marsh Island and Coffee Island (Portersville Bay)",
+   "what": "Barges and push boats are building rock breakwaters on the northwest side of Marsh Island and the southeast shore of Coffee Island (Isle aux Herbes).",
+   "tip": "Run at no-wake speed near the work. VHF 12 or 16.",
+   "where": "Portersville Bay, Mississippi Sound",
+   "when": "Marsh Island: Sep 4, 2026 to Apr 4, 2027. Coffee Island: Aug 10, 2026 to May 1, 2027",
+   "start": "2026-08-10",
+   "end": "2027-05-02",
+   "feed_end": {
+    "52598": "2027-04-05",
+    "50591": "2027-05-02"
+   },
+   "id": "n18",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Portersville Bay - Mississippi Sound - Marine Construction --- From: 2026-09-04 To: 2027-04-04 --- Breakwater structures will be constructed along the northwest side of Marsh Island in Portersville Bay, near approximate position 30-19-25.35N 088-13-34.10W. The breakwaters will be installed via shallow draft barge and will be identical to the existing structures located on the southern half of the island. On-scene vessels will include, but are not limited to, pushboats, barges, material handlers, and transport vessels. Mariners are requested to transit the area at no-wake speed. VHF-FM Channels: 12 and 16, POC: (251) 751-4127 and 251-895-6378",
+    "Portersville Bay - Mississippi Sound - Marine Construction --- From: 2026-08-10 To: 2027-05-01--- The Coffee Island Living Shoreline Project will take place in Portersville Bay. Operations will consist of the placement of riprap to create a 9,300 ft overlapping segmented breakwater on the southeast shoreline of Coffee Island (Isle aux Herbes). On-scene vessels will include, but are not limited to, push boats, barges, material handlers, and transport vessels. Mariners are requested to transit the area at no-wake speed. VHF-FM Channels: 12 and 16, POC: (251) 751-4127 and 251-895-6378"
+   ]
+  },
+  {
+   "uids": [
+    27315
+   ],
+   "regions": [
+    "grand",
+    "dauphin"
+   ],
+   "cat": "Construction",
+   "sev": "info",
+   "title": "Bayou La Batre city docks under construction",
+   "what": "A new boat launch, marina and fishing pier are being built, Monday to Friday, 6 a.m. to 6 p.m. The main channel stays open, but the launch basin is closed at times and may be boomed off.",
+   "tip": "Use caution and expect delays at the launch. VHF 9 or 16.",
+   "where": "Bayou La Batre City Docks",
+   "when": "Sep 15, 2025 to Sep 15, 2027",
+   "start": "2025-09-03",
+   "end": "2027-09-16",
+   "feed_end": {
+    "27315": "2027-09-16"
+   },
+   "id": "n19",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Bayou La Batre - Dock Construction --- From: 2025-09-15 To: 2027-09-15 --- Marine construction will be taking place along Bayou La Batre at the Bayou La Batre City Docks. Demolition and the new construction of a boat launch, marina and fishing vessel pier will be taking place in the area. Work will be conducted Monday through Friday, from 6:00 a.m. to 6:00 p.m. The main channel will not be obstructed during construction operations. The boat launch basin will be closed to marine traffic during some phases of construction and may be blocked by booms/turbidity controls. Mariners are urged to transit the area with caution. VHF-FM Channels: 9 and 16"
+   ]
+  },
+  {
+   "uids": [
+    28889
+   ],
+   "regions": [
+    "dauphin"
+   ],
+   "cat": "Buoy",
+   "sev": "info",
+   "title": "Yellow research buoy south of Dauphin Island",
+   "what": "A lighted yellow research buoy (ODAS), 3.9 feet tall, flashes yellow at night.",
+   "tip": "Watch for it at night and stay clear.",
+   "where": "30-10.2N 088-01.3W, Gulf side of Dauphin Island",
+   "when": "Since Sep 24, 2025, listed through 2029",
+   "start": "2025-09-24",
+   "end": "2029-09-01",
+   "feed_end": {
+    "28889": "2029-09-01"
+   },
+   "id": "n20",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Gulf of America - Research Buoy --- Established: 2025-09-24 --- A lighted yellow Ocean Data Acquisition System (ODAS) research buoy will be established in position 30-10-09.2N 088-01-18.8W. The buoy is 3.9 ft tall and features a flashing yellow light at night (Fl(5)Y 20s). Mariners are urged to transit the area with caution."
+   ]
+  },
+  {
+   "uids": [
+    49123
+   ],
+   "regions": [
+    "dauphin"
+   ],
+   "cat": "Dredging",
+   "sev": "info",
+   "title": "Fowl River dredge and marsh pipeline (ending soon)",
+   "what": "Hydraulic dredging and a 16 inch submerged plastic pipeline south of the Fowl River Access Channel, 24 hours a day Monday to Friday. Lighted pipeline signs mark it.",
+   "tip": "Use extreme caution and set up passing first (VHF 13, 16 or 77).",
+   "where": "South of Fowl River Access Channel, Mobile Bay",
+   "when": "Jul 27 to Dec 7, 2026",
+   "start": "2026-07-27",
+   "end": "2026-12-08",
+   "feed_end": {
+    "49123": "2026-12-08"
+   },
+   "id": "n21",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Mobile Bay – Fowl River – Dredge Operation --- From: 2026-07-27 To: 2026-12-07 --- Hydraulic dredging and marsh placement will be conducted south of Fowl River Access Channel. Work will take place 24-hours a day, Monday through Friday. On-scene equipment and vessels will include 8,500 feet of dredge pipe, the Dredge BLACKHAWK and Tender Boats PIN OAK and TODD MICHAEL. Watch for signs designating the 16\" submerged Plastic Pipeline. All Pipeline will be lighted per USCG Regulations as well as all vessels. Vessels are urged to transit with extreme caution, as underwater dredged material will be present and used to remediate and shape the marsh. Mariners are requested to coordinate passing arrangements in advance, maintain a safe distance from all project equipment, and transit the work area with caution. VHF-FM Channels: 13, 16 and 77"
+   ]
+  },
+  {
+   "uids": [
+    40885
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Hazard",
+   "sev": "med",
+   "title": "Possible unexploded ordnance near Fort Pickens: do not anchor",
+   "what": "The Corps of Engineers is studying old munitions near Santa Rosa Island and Fort Pickens. Unexploded ordnance can be extremely dangerous. If touched or moved it can explode.",
+   "tip": "Do not anchor or disturb the bottom in the high use areas. If you find something, call 911.",
+   "where": "Gulf and Pensacola Bay near Santa Rosa Island and Fort Pickens",
+   "when": "Apr 9, 2026, listed to 2036",
+   "start": "2026-04-09",
+   "end": "2036-04-10",
+   "feed_end": {
+    "40885": "2036-04-10"
+   },
+   "id": "n22",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "--- MSIB 32-26 - Potential Unexploded Ordnance (UXO) Hazard Gulf of America - Fort Pickens, FL --- The U.S. Army Corps of Engineers (USACE) is conducting feasibility studies under the CERCLA process to assess hazards associated with historical munitions to include potential unexploded ordnance (UXO) in the vicinity of Fort Pickens, Pensacola, FL. Due to historical usage of this area, the U.S. Coast Guard advises mariners of potential UXOs located within the Gulf of America and Pensacola Bay, near Santa Rosa Island, Fort Pickens, FL. UXOs should be considered extremely dangerous. If touched, moved, or disturbed, these items may detonate, causing severe injury, death, or property damage. Mariners are strongly urged not to anchor or conduct any bottom-disturbing activities within High Use Areas (HUA) and should exercise caution when conducting activities in the Low Use Areas (LUA). Reference diagrams, provided in the hard copy version of MSIB 32-26, identify Low Use Areas (LUA) in green and High Use Areas (HUA) in orange. If a mariner encounters a UXO, please contact 911 to report the location that it was found. Concerned parties may report any hazardous conditions to the U.S. Coast Guard Sector Mobile Command Center at (251) 266-5888. Additional information is available at: https://www.saj.usace.army.mil/FortPickens/"
+   ]
+  },
+  {
+   "uids": [
+    58857
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Military",
+   "sev": "med",
+   "title": "Air Force test area off Santa Rosa Island, daily 6 a.m. to 4 p.m.",
+   "what": "Air Force testing from Santa Rosa Island into the Gulf. All vessels must stay clear of the hazard area while it is active.",
+   "tip": "Listen on VHF 16 for hot range advisories before you head offshore.",
+   "where": "Gulf of America off Santa Rosa Island (east of Pensacola)",
+   "when": "Nov 30 to Dec 14, 2026",
+   "start": "2026-11-30",
+   "end": "2026-12-15",
+   "feed_end": {
+    "58857": "2026-12-15"
+   },
+   "id": "n23",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Gulf of America - U.S. Air Force Operation --- From: 2026-11-30 To: 2026-12-14 --- The U.S. Air Force will conduct testing operations from Santa Rosa Island, FL, into the Gulf of America. The hazard area will be active from 6:00 a.m. to 4:00 p.m., daily. The hazard area will be bound by the following approximate positions: 30-19-59.51N 086-49-48.18W, 30-22-54.31N 086-50-17.76W, 30-23-30.14N 086-45-00.09W, 30-17-00.58N 086-34-48.98W, 30-11-22.82N 086-30-23.54W, 30-06-13.44N 086-30-14.89W, 30-06-04.96N 086-46-31.25W, 30-07-24.32N 086-46-30.96W and 30-07-24.48N 086-49-07.08W. All vessels are required to remain clear of the operation/hazard area during the mission periods. Hot range advisories and broadcast notice to mariners will be transmitted via VHF-FM Channel 16 and on HF Upper Sideband 2182 KHZ, by the Eglin Joint Test and Training Operations Control Center (call sign: Wolfcall)."
+   ]
+  },
+  {
+   "uids": [
+    59677
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Military",
+   "sev": "med",
+   "title": "Air Force munition launches off Santa Rosa Island, daily 7 a.m. to 3 p.m.",
+   "what": "Munition launches from Santa Rosa Island into the Gulf. All vessels must stay clear of the hazard area while it is active.",
+   "tip": "Listen on VHF 16 for hot range advisories before you head offshore.",
+   "where": "Gulf of America off Santa Rosa Island (south-east of Pensacola)",
+   "when": "Dec 14 to Dec 18, 2026",
+   "start": "2026-12-14",
+   "end": "2026-12-19",
+   "feed_end": {
+    "59677": "2026-12-19"
+   },
+   "id": "n24",
+   "src": {
+    "label": "NAVCEN live notice feed (posted after LNM Week 48; expect it in Week 49)",
+    "url": "https://navcen.uscg.gov/msi",
+    "inLnm48": false,
+    "inLnm": false
+   },
+   "official": [
+    "Gulf of America - U.S. Air Force Operation --- From: 2026-12-14 To: 2026-12-18 --- The U.S. Air Force will conduct munition launches from Santa Rosa Island, FL, into the Gulf of America. The hazard area will be active from 7:00 a.m. to 3:00 p.m., daily. The hazard area will be bound by the following approximate positions: 30-23-34N 086-49-25W, 30-23-52N 086-47-13W, 30-19-27N 086-39-24W, 30-14-51N 086-34-15W, 30-09-25N 086-32-59W, 30-03-00N 086-36-31W, 30-00-01N 086-39-36W, 29-58-53N 086-46-35W, 30-00-40N 086-51-08W, 30-05-32N 086-57-08W, 30-11-11N 086-58-10W and 30-17-13N 086-55-00W. All vessels are required to remain clear of the operation/hazard area during the mission periods. Hot range advisories and broadcast notice to mariners will be transmitted via VHF-FM Channel 16 and on HF Upper Sideband 2182 KHZ, by the Eglin Joint Test and Training Operations Control Center (call sign: Wolfcall)."
+   ]
+  },
+  {
+   "uids": [
+    38431
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Construction",
+   "sev": "med",
+   "title": "Pensacola Bay Bridge fishing pier being torn down and rebuilt",
+   "what": "Crane barges, pile drivers and tow boats are working daily, 7 a.m. to 7 p.m.",
+   "tip": "Keep a safe distance from the equipment and boats.",
+   "where": "Pensacola Bay Bridge fishing pier",
+   "when": "Mar 5, 2026 to Jan 1, 2027",
+   "start": "2026-03-05",
+   "end": "2027-01-01",
+   "feed_end": {
+    "38431": "2027-01-01"
+   },
+   "id": "n25",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Pensacola Bay - Pier Demolition and Construction --- From: 2026-03-05 To: 2027-01-01 --- The demolition and reconstruction of the Pensacola Bay Bridge Fishing Pier will be conducted in Pensacola Bay. Operations will take place from 7:00 a.m. to 7:00 p.m., daily. Work will consist of the complete demolition of the existing pier structure, include pile cutting and removal, and the rebuilding of the fishing pier. On-scene vessels and equipment will include crane barges, pile driving equipment, towing vessels, and other support craft. Mariners are urged to use caution when transiting near the construction area and should maintain a safe distance from construction equipment and vessels."
+   ]
+  },
+  {
+   "uids": [
+    58763,
+    58765
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Dredging",
+   "sev": "med",
+   "title": "Dredge America working the Intracoastal near Fort McRee and Perdido Key",
+   "what": "Maintenance dredging in the Intracoastal (GIWW) near Mile 178 (Fort McRee) and Mile 171 (Perdido Key), 24 hours a day. The dredge can be up or down the channel from those spots.",
+   "tip": "Go slow near the dredge and set up passing first. VHF 13 or 16.",
+   "where": "Intracoastal (GIWW) Miles 171 (Perdido Key) and 178 (Fort McRee), west of Pensacola Pass",
+   "when": "Nov 19, 2026 to Feb 7, 2027",
+   "start": "2026-11-19",
+   "end": "2027-02-08",
+   "feed_end": {
+    "58763": "2027-02-08",
+    "58765": "2027-02-08"
+   },
+   "id": "n26",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "GIWW - Dredge Operations --- From: 2026-11-19 To: 2027-02-07 --- The Dredge AMERICA will be conducting maintenance dredging operations in the GIWW near Perdido Key, approximate Mile 171.0, EHL. Dredging operations may occur either upstream or downstream of the approximate location. Operations will be conducted 24-hours a day, 7-days a week. Dredged material will be placed into approved areas located adjacent to the channel. Mariners are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made. VHF-FM Channels: 13 and 16, POC: USACE (850) 784-9780",
+    "GIWW - Dredge Operations --- From: 2026-11-19 To: 2027-02-07 --- The Dredge AMERICA will be conducting maintenance dredging operations in the GIWW near Ft. McRee, approximate Mile 178.0, EHL. Dredging operations may occur either upstream or downstream of the approximate location. Operations will be conducted 24-hours a day, 7-days a week. Dredged material will be placed into approved areas located adjacent to the channel. Mariners are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made. VHF-FM Channels: 13 and 16, POC: USACE (850) 784-9780"
+   ]
+  },
+  {
+   "uids": [
+    59329
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Construction",
+   "sev": "info",
+   "title": "Shoreline restoration at Sherman Inlet and Magazine Point",
+   "what": "Barges and push boats are moving material and building breakwaters near the Intracoastal, 24 hours a day.",
+   "tip": "No-wake speed near the work. VHF 12 or 16.",
+   "where": "GIWW Mile 177.8, Pensacola Bay",
+   "when": "Jul 27, 2026 to Feb 28, 2027",
+   "start": "2026-07-27",
+   "end": "2027-03-01",
+   "feed_end": {
+    "59329": "2027-03-01"
+   },
+   "id": "n27",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "GIWW, Mile 177.8, EHL - Pensacola Bay - Shoreline Restoration --- From: 2026-07-27 To: 2027-02-28 --- Shoreline restoration will take place near Sherman Inlet and Magazine Point, along the GIWW and Pensacola Bay. Shoreline restoration, material transfer, and breakwater construction activities will take place within the project area. Material will be mechanically removed from Robertson Island, near GIWW, Mile 177.8, EHL, and transferred by barges to various beaches and nearshore sites located along the inshore coastline in the vicinity of the GIWW and Pensacola Harbor channels. Additional work will consist of breakwater construction and the planting of submerged aquatic vegetation. Breakwater structures will be constructed in close proximity to the GIWW near the Sherman Cove Inlet. Work will be conducted 24-hours a day, 7-days a week. On-scene vessels will include four push boats, six barges, and four crew transfer skiffs. Mariners are requested to transit the area at no wake speed and proceed with caution. VHF-FM Channels: 12 and 16, POC: (251) 284-4538 or (251) 980-2504"
+   ]
+  },
+  {
+   "uids": [
+    50162
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Buoy",
+   "sev": "info",
+   "title": "Temporary amber-light research buoy in the Gulf",
+   "what": "A temporary SOFAR spotter buoy with a 2.5 second flashing amber light.",
+   "tip": "Watch for it at night.",
+   "where": "About 30-19.2N 087-08.4W",
+   "when": "Aug 15, 2026 to Aug 14, 2027",
+   "start": "2026-08-15",
+   "end": "2027-08-15",
+   "feed_end": {
+    "50162": "2027-08-15"
+   },
+   "id": "n28",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Gulf of America - Temporary Buoy --- From: 2026-08-15 To: 2027-08-14 --- A temporary SOFAR spotter buoy will be established in the Gulf of America in approximate position 30-19-13.12N 087-08-26.41W. The buoy will feature a 2.5 second flashing amber light at night. Mariners should transit the area with caution."
+   ]
+  }
+ ],
+ "aids": [
+  {
+   "llnr": 7150,
+   "name": "Lower Hall Landing Dock Light",
+   "status": "structure destroyed",
+   "reported": "2024-07-11",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34005,
+   "name": "Pass Aux Herons Buoy 8",
+   "status": "temporary unlighted buoy in its place",
+   "reported": "2025-08-25",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34065,
+   "name": "Pass Aux Herons Buoy 17",
+   "status": "temporary unlighted buoy in its place",
+   "reported": "2026-03-09",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 6695,
+   "name": "Mobile Channel Light 82",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-04-22",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8320,
+   "name": "Pascagoula River Light 10",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-05-06",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8300,
+   "name": "Pascagoula River Daybeacon 5",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-05-13",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8130,
+   "name": "Pascagoula Channel Light 41",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-06-04",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8175,
+   "name": "Pascagoula Channel Light 43",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-06-04",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 7485,
+   "name": "Dog River Channel Light 8",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-06-15",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 33095,
+   "name": "Pensacola-Mobile Lighted Buoy 2",
+   "status": "temporary lighted buoy in its place",
+   "reported": "2026-06-24",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34030,
+   "name": "Pass Aux Herons Buoy 13",
+   "status": "temporary unlighted buoy in its place",
+   "reported": "2026-06-25",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5315,
+   "name": "Bayou Chico Daybeacon 7",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-07-13",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34080,
+   "name": "Pass Aux Herons Buoy 20",
+   "status": "temporary unlighted buoy in its place",
+   "reported": "2026-07-23",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8950,
+   "name": "Ocean Springs Channel Light 2",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-08-25",
+   "regions": [
+    "os",
+    "biloxi"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8070,
+   "name": "Pascagoula Channel Wreck Light",
+   "status": "structure destroyed",
+   "reported": "2026-08-25",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8755,
+   "name": "Biloxi East Channel Daybeacon 12",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-08-25",
+   "regions": [
+    "os",
+    "biloxi"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5325,
+   "name": "Bayou Chico Light 10",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-08-27",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8405,
+   "name": "Bayou Casotte Channel D Range Front Light",
+   "status": "structure damaged",
+   "reported": "2026-08-28",
+   "regions": [
+    "horn",
+    "pasc"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5680,
+   "name": "Escambia Bay Light 7",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-09-15",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 4745,
+   "name": "Pensacola Bay Entrance Buoy 7",
+   "status": "buoy damaged",
+   "reported": "2026-09-16",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 7170,
+   "name": "Dauphin Island Channel Daybeacon 4",
+   "status": "day marker damaged",
+   "reported": "2026-10-10",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 4990,
+   "name": "Pensacola Bay East Channel Inner Range Front Light",
+   "status": "day marker damaged",
+   "reported": "2026-10-10",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 7770,
+   "name": "Bayou Coden Daybeacon 1",
+   "status": "structure destroyed",
+   "reported": "2026-10-13",
+   "regions": [
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34320,
+   "name": "Bayou La Batre Light 3",
+   "status": "structure destroyed",
+   "reported": "2026-10-13",
+   "regions": [
+    "horn",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 4815,
+   "name": "Pensacola Bay Entrance Lighted Buoy 11",
+   "status": "light flashing the wrong pattern",
+   "reported": "2026-10-16",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5035,
+   "name": "Pensacola Bay Wreck Light WR2",
+   "status": "light is out",
+   "reported": "2026-10-16",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 10390,
+   "name": "Bayou Caddy Light 1",
+   "status": "structure damaged; temporary lighted buoy in its place",
+   "reported": "2026-10-22",
+   "regions": [
+    "bsl"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 10395,
+   "name": "Bayou Caddy Daybeacon 2",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-10-22",
+   "regions": [
+    "bsl"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 10400,
+   "name": "Bayou Caddy Daybeacon 3",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-10-22",
+   "regions": [
+    "bsl"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34400,
+   "name": "Cat Island Light 2",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-10-28",
+   "regions": [
+    "gulfport"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 33030,
+   "name": "Santa Rosa Sound Light 140",
+   "status": "structure destroyed",
+   "reported": "2026-10-29",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8470,
+   "name": "Bayou Casotte Channel Light 7",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-11-02",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 6300,
+   "name": "Mobile Channel Lighted Buoy 30",
+   "status": "light is out",
+   "reported": "2026-11-05",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 6130,
+   "name": "Mobile Bar Lighted Buoy 7",
+   "status": "light is out",
+   "reported": "2026-11-09",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 9410,
+   "name": "Big Lake Daybeacon 33",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-11-16",
+   "regions": [
+    "biloxi",
+    "gulfport"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 6725,
+   "name": "Twelve Mile Island Light",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-11-18",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 9050,
+   "name": "Biloxi Channel Daybeacon 22",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-11-30",
+   "regions": [
+    "os",
+    "biloxi"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8515,
+   "name": "Bayou Casotte Channel B Range Rear Light",
+   "status": "light is out",
+   "reported": "2026-11-30",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 6155,
+   "name": "Mobile Bar Lighted Buoy 12",
+   "status": "off station; buoy damaged",
+   "reported": "2026-12-03",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": true
+  },
+  {
+   "llnr": 6295,
+   "name": "Mobile Channel Lighted Buoy 29",
+   "status": "light is out",
+   "reported": "2026-12-03",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": true
+  },
+  {
+   "llnr": 8190,
+   "name": "Pascagoula Channel Light 46",
+   "status": "light is out",
+   "reported": "2026-12-03",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": true
+  },
+  {
+   "llnr": 34000,
+   "name": "Pass Aux Herons Buoy 6",
+   "status": "off station",
+   "reported": "2026-12-03",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": true
+  },
+  {
+   "llnr": 6610,
+   "name": "Mobile Channel Lighted Buoy 70",
+   "status": "light is out",
+   "reported": "2026-12-03",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": true
+  }
+ ]
+}
