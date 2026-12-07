@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T08:21:33-06:00",
+ "generated_at": "2026-12-07T08:14:15-06:00",
  "source_week": {
   "week": 48,
   "year": 2026,
@@ -8,8 +8,8 @@
   "file": "lnm0848g2026.pdf",
   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf"
  },
- "asOf": "2026-12-06",
- "feedUpdated": "Dec 6, 2026, about 8:15 AM CT",
+ "asOf": "2026-12-07",
+ "feedUpdated": "Dec 7, 2026, about 8:00 AM CT",
  "lnm": {
   "week": 48,
   "date": "2026-12-02",
@@ -34,38 +34,6 @@
  "items": [
   {
    "uids": [
-    59515
-   ],
-   "regions": [
-    "pasc",
-    "horn",
-    "grand"
-   ],
-   "cat": "Dredging",
-   "sev": "high",
-   "title": "Dredge pipeline blocks Pascagoula Channel at Ingalls",
-   "what": "Dredge General Bradley is working near Pier 4 on the east side of Ingalls Shipyard, 24 hours a day. A floating hose and pipeline crosses the Pascagoula Channel east to west and blocks it. The pipeline is marked and lighted and a tug helps with traffic.",
-   "tip": "Slow down. Call the work boats on VHF 13 or 72 about an hour ahead to set up a safe pass. Check before you run this channel, especially at night.",
-   "where": "Pascagoula Channel, by Ingalls Shipyard Pier 4",
-   "when": "Dec 3 to Dec 6, 2026 (the feed lists it through Dec 7)",
-   "start": "2026-12-03",
-   "end": "2026-12-07",
-   "feed_end": {
-    "59515": "2026-12-07"
-   },
-   "id": "n1",
-   "src": {
-    "label": "NAVCEN live notice feed (posted after LNM Week 48; expect it in Week 49)",
-    "url": "https://navcen.uscg.gov/msi",
-    "inLnm48": false,
-    "inLnm": false
-   },
-   "official": [
-    "Pascagoula Channel - Dredge Operation --- From: 2026-12-03 To: 2026-12-06 --- Dredging operations will be conducted near Pier 4 on the east side of Ingalls Shipyard, adjacent to the Pascagoula Channel. Work will be conducted 24-hours a day, 7-days a week. On-scene vessels and equipment will include the Dredge GENERAL BRADLEY, T/V DOUGLAS B., T/V CAPT. BRENNAN, and Crew Boat YELLOWEDGE. A temporary floating rubber hose and pipeline system will cross the Pascagoula Channel from east to west, blocking the channel. The pipeline will be marked and lighted during operations, with a tug available to assist with traffic coordination, as needed. Vessels should contact the project vessels one hour in advance to coordinate passing arrangements. Mariners transiting the area are urged to transit with caution and at their slowest safe speed to minimize wake. VHF-FM Channel: 13 and 72, POC: (419) 541-0153"
-   ]
-  },
-  {
-   "uids": [
     59092,
     59418
    ],
@@ -88,7 +56,7 @@
     "59092": "2026-12-09",
     "59418": "2026-12-16"
    },
-   "id": "n2",
+   "id": "n1",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -122,7 +90,7 @@
    "feed_end": {
     "39553": "2027-05-25"
    },
-   "id": "n3",
+   "id": "n2",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -155,7 +123,7 @@
    "feed_end": {
     "57532": "2027-05-03"
    },
-   "id": "n4",
+   "id": "n3",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -188,7 +156,7 @@
    "feed_end": {
     "57631": "2027-03-01"
    },
-   "id": "n5",
+   "id": "n4",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -218,7 +186,7 @@
    "feed_end": {
     "59067": "2027-05-15"
    },
-   "id": "n6",
+   "id": "n5",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -248,7 +216,7 @@
    "feed_end": {
     "55930": "2026-12-28"
    },
-   "id": "n7",
+   "id": "n6",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -278,7 +246,7 @@
    "feed_end": {
     "28890": "2029-09-01"
    },
-   "id": "n8",
+   "id": "n7",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -310,7 +278,7 @@
     "56773": "2026-12-15",
     "56774": "2026-12-15"
    },
-   "id": "n9",
+   "id": "n8",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -341,7 +309,7 @@
    "feed_end": {
     "58939": "2027-01-19"
    },
-   "id": "n10",
+   "id": "n9",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -374,7 +342,7 @@
     "48504": "2027-04-13",
     "50821": "2027-04-13"
    },
-   "id": "n11",
+   "id": "n10",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -405,7 +373,7 @@
    "feed_end": {
     "57996": "2027-03-01"
    },
-   "id": "n12",
+   "id": "n11",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -435,7 +403,7 @@
    "feed_end": {
     "9960": "2027-02-16"
    },
-   "id": "n13",
+   "id": "n12",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -465,7 +433,7 @@
    "feed_end": {
     "58040": "2030-05-01"
    },
-   "id": "n14",
+   "id": "n13",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -495,7 +463,7 @@
    "feed_end": {
     "48057": "2028-12-31"
    },
-   "id": "n15",
+   "id": "n14",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -525,7 +493,7 @@
    "feed_end": {
     "57604": "2027-05-01"
    },
-   "id": "n16",
+   "id": "n15",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -555,7 +523,7 @@
    "feed_end": {
     "56616": "2027-02-01"
    },
-   "id": "n17",
+   "id": "n16",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -588,7 +556,7 @@
     "52598": "2027-04-05",
     "50591": "2027-05-02"
    },
-   "id": "n18",
+   "id": "n17",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -620,7 +588,7 @@
    "feed_end": {
     "27315": "2027-09-16"
    },
-   "id": "n19",
+   "id": "n18",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -650,7 +618,7 @@
    "feed_end": {
     "28889": "2029-09-01"
    },
-   "id": "n20",
+   "id": "n19",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -680,7 +648,7 @@
    "feed_end": {
     "49123": "2026-12-08"
    },
-   "id": "n21",
+   "id": "n20",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -710,7 +678,7 @@
    "feed_end": {
     "40885": "2036-04-10"
    },
-   "id": "n22",
+   "id": "n21",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -740,7 +708,7 @@
    "feed_end": {
     "58857": "2026-12-15"
    },
-   "id": "n23",
+   "id": "n22",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -770,7 +738,7 @@
    "feed_end": {
     "59677": "2026-12-19"
    },
-   "id": "n24",
+   "id": "n23",
    "src": {
     "label": "NAVCEN live notice feed (posted after LNM Week 48; expect it in Week 49)",
     "url": "https://navcen.uscg.gov/msi",
@@ -800,7 +768,7 @@
    "feed_end": {
     "38431": "2027-01-01"
    },
-   "id": "n25",
+   "id": "n24",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -832,7 +800,7 @@
     "58763": "2027-02-08",
     "58765": "2027-02-08"
    },
-   "id": "n26",
+   "id": "n25",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -863,7 +831,7 @@
    "feed_end": {
     "59329": "2027-03-01"
    },
-   "id": "n27",
+   "id": "n26",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -893,7 +861,7 @@
    "feed_end": {
     "50162": "2027-08-15"
    },
-   "id": "n28",
+   "id": "n27",
    "src": {
     "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
     "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
@@ -1355,6 +1323,16 @@
    "reported": "2026-12-03",
    "regions": [
     "mobile"
+   ],
+   "newSinceLnm48": true
+  },
+  {
+   "llnr": 33185,
+   "name": "Pensacola-Mobile Light 7",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-12-07",
+   "regions": [
+    "pensacola"
    ],
    "newSinceLnm48": true
   }
