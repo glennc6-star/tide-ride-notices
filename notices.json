@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T08:14:15-06:00",
+ "generated_at": "2026-12-10T08:19:13-06:00",
  "source_week": {
-  "week": 48,
+  "week": 49,
   "year": 2026,
-  "posted": "2026-12-02",
-  "file": "lnm0848g2026.pdf",
-  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf"
+  "posted": "2026-12-09",
+  "file": "lnm0849g2026.pdf",
+  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf"
  },
- "asOf": "2026-12-07",
- "feedUpdated": "Dec 7, 2026, about 8:00 AM CT",
+ "asOf": "2026-12-10",
+ "feedUpdated": "Dec 10, 2026, about 8:15 AM CT",
  "lnm": {
-  "week": 48,
-  "date": "2026-12-02",
-  "label": "LNM Week 48, Dec 2, 2026",
-  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+  "week": 49,
+  "date": "2026-12-09",
+  "label": "LNM Week 49, Dec 9, 2026",
+  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
   "district": "Heartland (Gulf) District, formerly Eighth District"
  },
  "msiUrl": "https://navcen.uscg.gov/msi",
@@ -34,7 +34,6 @@
  "items": [
   {
    "uids": [
-    59092,
     59418
    ],
    "regions": [
@@ -53,18 +52,16 @@
    "start": "2026-11-24",
    "end": "2026-12-16",
    "feed_end": {
-    "59092": "2026-12-09",
     "59418": "2026-12-16"
    },
    "id": "n1",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
    "official": [
-    "Mississippi Sound - Downed Aircraft --- Reported: 2026-11-24 --- A Cessna aircraft has been reported downed in updated approximate position 30-15-54.0N 088-35-30.0W, on November 24, 2026. The downed aircraft is reportedly not marked. Mariners are urged to avoid this area.",
     "Mississippi Sound - Downed Aircraft --- Reported: 2026-11-24 --- Mariners operating in the vicinity of the recent Cessna airplane crash that occurred on the Mississippi Sound on November 24, 2026, may encounter aircraft wreckage or debris associated with this incident. The reported location of the crash occurred north of Horn Island, at approximate position 30-15-54.0N 088-35-30.0W. Individuals who observe or locate suspected wreckage are requested to report the finding to the Federal Aviation Administration, at (769) 226-0318. When making a report, individuals may provide the location of the item, a description of the wreckage or debris, the time observed, and any other relevant information that may assist responding agencies. Do not handle, move, or remove suspected aircraft wreckage or debris unless directed by a responding authority. Concerned parties should contact the U.S. Coast Guard Sector Mobile Command Center, at (251) 266-5888, or on VHF-FM Channel 16."
    ]
   },
@@ -92,8 +89,8 @@
    },
    "id": "n2",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -125,8 +122,8 @@
    },
    "id": "n3",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -158,13 +155,13 @@
    },
    "id": "n4",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
    "official": [
-    "Biloxi East Channel - Mississippi Sound - Dredge and Disposal Operation --- From: 2026-11-10 To: 2027-02-28 --- Dredging and disposal operations will be conducted in the Mississippi Sound near the Biloxi East Channel and Deer Island. Operations will be conducted 24-hours a day, 7-days a week. The Dredge COASTAL ROSE will conduct dredging operations in the project area. Dredged material will be transported via floating and submerged pipeline to fill and rehabilitation areas located off the southern and eastern tips of Deer Island. On-scene vessels and equipment will include barges, tug boats, crew boats, floating pipeline, submerged pipeline, and additional construction equipment. Vessels, pipeline, and equipment will be staged in or near the project area and outside of the channel. Mariners are urged to transit the area with caution and at their slowest safe speed after coordinating with the on-scene project vessels. VHF-FM Channels: 13 ,16, 69 and 74, POC: (985) 960-2819"
+    "Biloxi East Channel - Mississippi Sound - Dredge and Disposal Operation --- From: 2026-11-10 To: 2027-02-28 --- Dredging and disposal operations will be conducted in the Mississippi Sound near the Biloxi East Channel and Deer Island. Operations will be conducted 24-hours a day, 7-days a week. The Dredge COASTAL ROSE will conduct dredging operations in the project area. Dredged material will be transported via floating and submerged pipeline to fill rehabilitation areas located off the southern and eastern tips of Deer Island. On-scene vessels and equipment will include barges, tug boats, crew boats, floating pipeline, submerged pipeline, and additional construction equipment. Vessels, pipeline, and equipment will be staged in or near the project area and outside of the channel. Mariners are urged to transit the area with caution and at their slowest safe speed after coordinating with the on-scene project vessels. VHF-FM Channels: 13 ,16, 69 and 74, POC: (985) 960-2819"
    ]
   },
   {
@@ -188,8 +185,8 @@
    },
    "id": "n5",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -218,8 +215,8 @@
    },
    "id": "n6",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -248,8 +245,8 @@
    },
    "id": "n7",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -280,8 +277,8 @@
    },
    "id": "n8",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -311,8 +308,8 @@
    },
    "id": "n9",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -344,8 +341,8 @@
    },
    "id": "n10",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -375,8 +372,8 @@
    },
    "id": "n11",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -405,8 +402,8 @@
    },
    "id": "n12",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -435,8 +432,8 @@
    },
    "id": "n13",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -465,8 +462,8 @@
    },
    "id": "n14",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -495,8 +492,8 @@
    },
    "id": "n15",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -525,8 +522,8 @@
    },
    "id": "n16",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -558,8 +555,8 @@
    },
    "id": "n17",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -590,8 +587,8 @@
    },
    "id": "n18",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -620,43 +617,13 @@
    },
    "id": "n19",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
    "official": [
     "Gulf of America - Research Buoy --- Established: 2025-09-24 --- A lighted yellow Ocean Data Acquisition System (ODAS) research buoy will be established in position 30-10-09.2N 088-01-18.8W. The buoy is 3.9 ft tall and features a flashing yellow light at night (Fl(5)Y 20s). Mariners are urged to transit the area with caution."
-   ]
-  },
-  {
-   "uids": [
-    49123
-   ],
-   "regions": [
-    "dauphin"
-   ],
-   "cat": "Dredging",
-   "sev": "info",
-   "title": "Fowl River dredge and marsh pipeline (ending soon)",
-   "what": "Hydraulic dredging and a 16 inch submerged plastic pipeline south of the Fowl River Access Channel, 24 hours a day Monday to Friday. Lighted pipeline signs mark it.",
-   "tip": "Use extreme caution and set up passing first (VHF 13, 16 or 77).",
-   "where": "South of Fowl River Access Channel, Mobile Bay",
-   "when": "Jul 27 to Dec 7, 2026",
-   "start": "2026-07-27",
-   "end": "2026-12-08",
-   "feed_end": {
-    "49123": "2026-12-08"
-   },
-   "id": "n20",
-   "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
-    "inLnm48": true,
-    "inLnm": true
-   },
-   "official": [
-    "Mobile Bay – Fowl River – Dredge Operation --- From: 2026-07-27 To: 2026-12-07 --- Hydraulic dredging and marsh placement will be conducted south of Fowl River Access Channel. Work will take place 24-hours a day, Monday through Friday. On-scene equipment and vessels will include 8,500 feet of dredge pipe, the Dredge BLACKHAWK and Tender Boats PIN OAK and TODD MICHAEL. Watch for signs designating the 16\" submerged Plastic Pipeline. All Pipeline will be lighted per USCG Regulations as well as all vessels. Vessels are urged to transit with extreme caution, as underwater dredged material will be present and used to remediate and shape the marsh. Mariners are requested to coordinate passing arrangements in advance, maintain a safe distance from all project equipment, and transit the work area with caution. VHF-FM Channels: 13, 16 and 77"
    ]
   },
   {
@@ -678,10 +645,10 @@
    "feed_end": {
     "40885": "2036-04-10"
    },
-   "id": "n21",
+   "id": "n20",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -708,10 +675,10 @@
    "feed_end": {
     "58857": "2026-12-15"
    },
-   "id": "n22",
+   "id": "n21",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -738,12 +705,12 @@
    "feed_end": {
     "59677": "2026-12-19"
    },
-   "id": "n23",
+   "id": "n22",
    "src": {
-    "label": "NAVCEN live notice feed (posted after LNM Week 48; expect it in Week 49)",
-    "url": "https://navcen.uscg.gov/msi",
-    "inLnm48": false,
-    "inLnm": false
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
    },
    "official": [
     "Gulf of America - U.S. Air Force Operation --- From: 2026-12-14 To: 2026-12-18 --- The U.S. Air Force will conduct munition launches from Santa Rosa Island, FL, into the Gulf of America. The hazard area will be active from 7:00 a.m. to 3:00 p.m., daily. The hazard area will be bound by the following approximate positions: 30-23-34N 086-49-25W, 30-23-52N 086-47-13W, 30-19-27N 086-39-24W, 30-14-51N 086-34-15W, 30-09-25N 086-32-59W, 30-03-00N 086-36-31W, 30-00-01N 086-39-36W, 29-58-53N 086-46-35W, 30-00-40N 086-51-08W, 30-05-32N 086-57-08W, 30-11-11N 086-58-10W and 30-17-13N 086-55-00W. All vessels are required to remain clear of the operation/hazard area during the mission periods. Hot range advisories and broadcast notice to mariners will be transmitted via VHF-FM Channel 16 and on HF Upper Sideband 2182 KHZ, by the Eglin Joint Test and Training Operations Control Center (call sign: Wolfcall)."
@@ -768,10 +735,10 @@
    "feed_end": {
     "38431": "2027-01-01"
    },
-   "id": "n24",
+   "id": "n23",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -800,10 +767,10 @@
     "58763": "2027-02-08",
     "58765": "2027-02-08"
    },
-   "id": "n25",
+   "id": "n24",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -831,10 +798,10 @@
    "feed_end": {
     "59329": "2027-03-01"
    },
-   "id": "n26",
+   "id": "n25",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -861,15 +828,46 @@
    "feed_end": {
     "50162": "2027-08-15"
    },
-   "id": "n27",
+   "id": "n26",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 48 (Dec 2, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0848g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
    "official": [
     "Gulf of America - Temporary Buoy --- From: 2026-08-15 To: 2027-08-14 --- A temporary SOFAR spotter buoy will be established in the Gulf of America in approximate position 30-19-13.12N 087-08-26.41W. The buoy will feature a 2.5 second flashing amber light at night. Mariners should transit the area with caution."
+   ]
+  },
+  {
+   "uids": [
+    60005
+   ],
+   "regions": [
+    "pensacola"
+   ],
+   "cat": "Notice",
+   "sev": "info",
+   "title": "Notice: Sector Mobile, Territorial Sea",
+   "what": "NEW Coast Guard notice (plain-English summary coming). Coast Guard wording: Gulf of America - Whale Sighting --- Reported: 2026-12-08 --- NOAA Fisheries announces that on December 8, 2026, an unidentified whale was sighted in the waters in the vicinity of Walton, Okaloosa, Santa Rosa, and Escambia Counties, FL. Please report all right whale sightings to (877) WHALE-HELP or to the U.S. Coast Guard via VHF-FM Channel 16. Right whales are slow moving animals that are prone to collisions...",
+   "tip": "Read the official wording below. If you are not sure, call Coast Guard Sector Mobile at (251) 266-5888 or hail VHF 16.",
+   "where": "Sector Mobile, Territorial Sea",
+   "when": "Dec 8, 2026 to Dec 12, 2026",
+   "start": "2026-12-08",
+   "end": "2026-12-13",
+   "auto": true,
+   "feed_end": {
+    "60005": "2026-12-12"
+   },
+   "id": "n27",
+   "src": {
+    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
+    "inLnm48": true,
+    "inLnm": true
+   },
+   "official": [
+    "Gulf of America - Whale Sighting --- Reported: 2026-12-08 --- NOAA Fisheries announces that on December 8, 2026, an unidentified whale was sighted in the waters in the vicinity of Walton, Okaloosa, Santa Rosa, and Escambia Counties, FL. Please report all right whale sightings to (877) WHALE-HELP or to the U.S. Coast Guard via VHF-FM Channel 16. Right whales are slow moving animals that are prone to collisions with vessels. Vessel operators are reminded to use caution around right whales and operate at a safe speed. Intentionally approaching right whales is prohibited and may result in a violation of federal law. Federal law requires mariners avoid right whales by at least 500 yards, this includes boats, drones, and paddleboats."
    ]
   }
  ],
@@ -1098,16 +1096,6 @@
    "newSinceLnm48": false
   },
   {
-   "llnr": 4990,
-   "name": "Pensacola Bay East Channel Inner Range Front Light",
-   "status": "day marker damaged",
-   "reported": "2026-10-10",
-   "regions": [
-    "pensacola"
-   ],
-   "newSinceLnm48": false
-  },
-  {
    "llnr": 7770,
    "name": "Bayou Coden Daybeacon 1",
    "status": "structure destroyed",
@@ -1263,18 +1251,6 @@
    "newSinceLnm48": false
   },
   {
-   "llnr": 8515,
-   "name": "Bayou Casotte Channel B Range Rear Light",
-   "status": "light is out",
-   "reported": "2026-11-30",
-   "regions": [
-    "horn",
-    "pasc",
-    "grand"
-   ],
-   "newSinceLnm48": false
-  },
-  {
    "llnr": 6155,
    "name": "Mobile Bar Lighted Buoy 12",
    "status": "off station; buoy damaged",
@@ -1282,7 +1258,7 @@
    "regions": [
     "dauphin"
    ],
-   "newSinceLnm48": true
+   "newSinceLnm48": false
   },
   {
    "llnr": 6295,
@@ -1292,7 +1268,7 @@
    "regions": [
     "dauphin"
    ],
-   "newSinceLnm48": true
+   "newSinceLnm48": false
   },
   {
    "llnr": 8190,
@@ -1304,7 +1280,7 @@
     "pasc",
     "grand"
    ],
-   "newSinceLnm48": true
+   "newSinceLnm48": false
   },
   {
    "llnr": 34000,
@@ -1314,17 +1290,7 @@
    "regions": [
     "dauphin"
    ],
-   "newSinceLnm48": true
-  },
-  {
-   "llnr": 6610,
-   "name": "Mobile Channel Lighted Buoy 70",
-   "status": "light is out",
-   "reported": "2026-12-03",
-   "regions": [
-    "mobile"
-   ],
-   "newSinceLnm48": true
+   "newSinceLnm48": false
   },
   {
    "llnr": 33185,
@@ -1334,7 +1300,7 @@
    "regions": [
     "pensacola"
    ],
-   "newSinceLnm48": true
+   "newSinceLnm48": false
   }
  ]
 }
