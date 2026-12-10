@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T08:19:13-06:00",
+ "generated_at": "2026-12-10T08:19:49-06:00",
  "source_week": {
   "week": 49,
   "year": 2026,
@@ -848,14 +848,13 @@
    ],
    "cat": "Notice",
    "sev": "info",
-   "title": "Notice: Sector Mobile, Territorial Sea",
-   "what": "NEW Coast Guard notice (plain-English summary coming). Coast Guard wording: Gulf of America - Whale Sighting --- Reported: 2026-12-08 --- NOAA Fisheries announces that on December 8, 2026, an unidentified whale was sighted in the waters in the vicinity of Walton, Okaloosa, Santa Rosa, and Escambia Counties, FL. Please report all right whale sightings to (877) WHALE-HELP or to the U.S. Coast Guard via VHF-FM Channel 16. Right whales are slow moving animals that are prone to collisions...",
-   "tip": "Read the official wording below. If you are not sure, call Coast Guard Sector Mobile at (251) 266-5888 or hail VHF 16.",
-   "where": "Sector Mobile, Territorial Sea",
+   "title": "Whale sighting off the Florida Panhandle",
+   "what": "NOAA reports an unidentified whale (possibly a right whale) seen Dec 8 off Walton, Okaloosa, Santa Rosa and Escambia Counties, FL. Right whales are slow and easy to hit.",
+   "tip": "Keep a sharp lookout and slow down offshore of Pensacola. Stay well back from any whale. Report sightings to (877) WHALE-HELP or Coast Guard VHF 16.",
+   "where": "Gulf waters off Walton to Escambia Counties, FL",
    "when": "Dec 8, 2026 to Dec 12, 2026",
    "start": "2026-12-08",
    "end": "2026-12-13",
-   "auto": true,
    "feed_end": {
     "60005": "2026-12-12"
    },
