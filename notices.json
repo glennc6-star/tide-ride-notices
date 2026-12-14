@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T08:19:49-06:00",
+ "generated_at": "2026-12-14T08:20:40-06:00",
  "source_week": {
   "week": 49,
   "year": 2026,
@@ -8,8 +8,8 @@
   "file": "lnm0849g2026.pdf",
   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf"
  },
- "asOf": "2026-12-10",
- "feedUpdated": "Dec 10, 2026, about 8:15 AM CT",
+ "asOf": "2026-12-14",
+ "feedUpdated": "Dec 14, 2026, about 8:15 AM CT",
  "lnm": {
   "week": 49,
   "date": "2026-12-09",
@@ -95,7 +95,7 @@
     "inLnm": true
    },
    "official": [
-    "Mississippi Sound - Dredge Operation --- From: 2026-03-30 To: 2027-05-24 --- Dredging operations will be conducted from Deer Island to Henderson Point in the Mississippi Sound and adjacent navigation channels. Work will take place 24-hours a day, 7-days a week. On-scene vessels and equipment will include the Dredge CREW COMPASS, barges, pipeline, and support craft. Operations may restrict navigation due to the presence of floating and submerged pipelines, anchor wires, and limited maneuverability of the dredging equipment. Vessels are requested to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made. VHF-FM Channels: 13 and 16, POC: (904) 334-0893"
+    "Mississippi Sound - Dredge Operation --- From: 2026-03-30 To: 2027-05-24 --- Dredging operations will be conducted from Deer Island to Henderson Point in the Mississippi Sound and adjacent navigation channels. Work will take place 24-hours a day, 7-days a week. On-scene vessels and equipment will include the Dredge CREW COMPASS, Dredge ZEUS, barges, excavators, booster pumps, floating and submerged pipeline, and support craft. Dredges may operate simultaneously at separate locations or within the same general project area. Operations may restrict navigation due to the presence of floating and submerged pipelines, anchor wires, limited maneuverability of the dredging equipment and vessels, and increased vessel presence in the project area. Vessels should coordinate with the dredge(s) before transiting the work area to confirm current dredge positions, pipeline configurations, navigational restrictions, and safe passage arrangements. Vessels are requested to transit the area at their slowest safe speed and proceed with caution. VHF-FM Channels: 13 and 16, POC: (904) 334-0893"
    ]
   },
   {
@@ -841,32 +841,66 @@
   },
   {
    "uids": [
-    60005
+    60197
    ],
    "regions": [
-    "pensacola"
+    "mobile"
    ],
-   "cat": "Notice",
-   "sev": "info",
-   "title": "Whale sighting off the Florida Panhandle",
-   "what": "NOAA reports an unidentified whale (possibly a right whale) seen Dec 8 off Walton, Okaloosa, Santa Rosa and Escambia Counties, FL. Right whales are slow and easy to hit.",
-   "tip": "Keep a sharp lookout and slow down offshore of Pensacola. Stay well back from any whale. Report sightings to (877) WHALE-HELP or Coast Guard VHF 16.",
-   "where": "Gulf waters off Walton to Escambia Counties, FL",
-   "when": "Dec 8, 2026 to Dec 12, 2026",
-   "start": "2026-12-08",
-   "end": "2026-12-13",
+   "cat": "Hazard",
+   "sev": "med",
+   "title": "Hazard: Mobile River",
+   "what": "NEW Coast Guard notice (plain-English summary coming). Coast Guard wording: Chickasaw Creek - Mobile River - Transit Restrictions --- Reported: 2026-12-10 --- Based on a review conducted in December 2026 and current water depths within Chickasaw Creek, the following vessel size restrictions are in place: - Ocean-going vessels, under power and with steering, less than 450 ft in length, 70 ft or less in beam, and with a maximum draft of 23 ft, may transit the Chickasaw/Chickasabogue Bridge...",
+   "tip": "Read the official wording below. If you are not sure, call Coast Guard Sector Mobile at (251) 266-5888 or hail VHF 16.",
+   "where": "Mobile River",
+   "when": "Dec 10, 2026 to Jan 1, 2028",
+   "start": "2026-12-10",
+   "end": "2028-01-02",
+   "auto": true,
    "feed_end": {
-    "60005": "2026-12-12"
+    "60197": "2028-01-01"
    },
    "id": "n27",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 49 (Dec 9, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0849g2026.pdf",
-    "inLnm48": true,
-    "inLnm": true
+    "label": "NAVCEN live notice feed (posted after LNM Week 49; expect it in Week 50)",
+    "url": "https://navcen.uscg.gov/msi",
+    "inLnm48": false,
+    "inLnm": false
    },
    "official": [
-    "Gulf of America - Whale Sighting --- Reported: 2026-12-08 --- NOAA Fisheries announces that on December 8, 2026, an unidentified whale was sighted in the waters in the vicinity of Walton, Okaloosa, Santa Rosa, and Escambia Counties, FL. Please report all right whale sightings to (877) WHALE-HELP or to the U.S. Coast Guard via VHF-FM Channel 16. Right whales are slow moving animals that are prone to collisions with vessels. Vessel operators are reminded to use caution around right whales and operate at a safe speed. Intentionally approaching right whales is prohibited and may result in a violation of federal law. Federal law requires mariners avoid right whales by at least 500 yards, this includes boats, drones, and paddleboats."
+    "Chickasaw Creek - Mobile River - Transit Restrictions --- Reported: 2026-12-10 --- Based on a review conducted in December 2026 and current water depths within Chickasaw Creek, the following vessel size restrictions are in place: - Ocean-going vessels, under power and with steering, less than 450 ft in length, 70 ft or less in beam, and with a maximum draft of 23 ft, may transit the Chickasaw/Chickasabogue Bridge and Chickasaw Channel while carrying a licensed Harbor Pilot. - These restrictions apply specifically to passage through the bridge and do not govern channel navigation outside of those limits. Larger vessels may be authorized to transit the bridge and channel under emergency or other exigent circumstances with prior approval from the Harbormaster. Authorization will be evaluated on a case-by­-case basis and will consider factors including, but not limited to, vessel type, maneuvering characteristics, available equipment, draft, weather conditions, tidal conditions, and the condition of the bridge fender system. All transits within Chickasaw Creek conducted by Harbor Pilots shall be limited to daylight hours."
+   ]
+  },
+  {
+   "uids": [
+    60274
+   ],
+   "regions": [
+    "os",
+    "biloxi",
+    "gulfport"
+   ],
+   "cat": "Dredging",
+   "sev": "med",
+   "title": "Dredging: Biloxi Channel",
+   "what": "NEW Coast Guard notice (plain-English summary coming). Coast Guard wording: Biloxi Channel - Dredge Staging Area --- From: 2026-12-11 To: 2027-05-25 --- A staging area for dredge equipment, vessels and pipeline will be located along the Biloxi Channel near the Beau Rivage Casino. Mariners are urged to transit the area with caution.",
+   "tip": "Read the official wording below. If you are not sure, call Coast Guard Sector Mobile at (251) 266-5888 or hail VHF 16.",
+   "where": "Biloxi Channel",
+   "when": "Dec 11, 2026 to May 26, 2027",
+   "start": "2026-12-11",
+   "end": "2027-05-27",
+   "auto": true,
+   "feed_end": {
+    "60274": "2027-05-26"
+   },
+   "id": "n28",
+   "src": {
+    "label": "NAVCEN live notice feed (posted after LNM Week 49; expect it in Week 50)",
+    "url": "https://navcen.uscg.gov/msi",
+    "inLnm48": false,
+    "inLnm": false
+   },
+   "official": [
+    "Biloxi Channel - Dredge Staging Area --- From: 2026-12-11 To: 2027-05-25 --- A staging area for dredge equipment, vessels and pipeline will be located along the Biloxi Channel near the Beau Rivage Casino. Mariners are urged to transit the area with caution."
    ]
   }
  ],
@@ -1208,16 +1242,6 @@
    "newSinceLnm48": false
   },
   {
-   "llnr": 6130,
-   "name": "Mobile Bar Lighted Buoy 7",
-   "status": "light is out",
-   "reported": "2026-11-09",
-   "regions": [
-    "dauphin"
-   ],
-   "newSinceLnm48": false
-  },
-  {
    "llnr": 9410,
    "name": "Big Lake Daybeacon 33",
    "status": "structure destroyed; temporary unlighted buoy in its place",
@@ -1300,6 +1324,38 @@
     "pensacola"
    ],
    "newSinceLnm48": false
+  },
+  {
+   "llnr": 6145,
+   "name": "Mobile Bar Lighted Buoy 10",
+   "status": "off station",
+   "reported": "2026-12-10",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": true
+  },
+  {
+   "llnr": 6165,
+   "name": "Mobile Bar Lighted Buoy 14",
+   "status": "off station",
+   "reported": "2026-12-10",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": true
+  },
+  {
+   "llnr": 8515,
+   "name": "Bayou Casotte Channel B Range Rear Light",
+   "status": "light is out",
+   "reported": "2026-12-11",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": true
   }
  ]
 }
