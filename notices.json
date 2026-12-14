@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T08:20:40-06:00",
+ "generated_at": "2026-12-14T08:21:32-06:00",
  "source_week": {
   "week": 49,
   "year": 2026,
@@ -847,15 +847,14 @@
     "mobile"
    ],
    "cat": "Hazard",
-   "sev": "med",
-   "title": "Hazard: Mobile River",
-   "what": "NEW Coast Guard notice (plain-English summary coming). Coast Guard wording: Chickasaw Creek - Mobile River - Transit Restrictions --- Reported: 2026-12-10 --- Based on a review conducted in December 2026 and current water depths within Chickasaw Creek, the following vessel size restrictions are in place: - Ocean-going vessels, under power and with steering, less than 450 ft in length, 70 ft or less in beam, and with a maximum draft of 23 ft, may transit the Chickasaw/Chickasabogue Bridge...",
-   "tip": "Read the official wording below. If you are not sure, call Coast Guard Sector Mobile at (251) 266-5888 or hail VHF 16.",
-   "where": "Mobile River",
-   "when": "Dec 10, 2026 to Jan 1, 2028",
+   "sev": "info",
+   "title": "Ship size limits at the Chickasaw Creek bridge (Mobile River)",
+   "what": "Because of shallow water in Chickasaw Creek, only ocean-going ships under 450 feet long, 70 feet wide or less, and drawing 23 feet or less may go through the Chickasaw/Chickasabogue Bridge and Chickasaw Channel, and they must carry a licensed harbor pilot. Harbor pilot transits there are daylight only.",
+   "tip": "These limits are for big ships, not small boats. If you run Chickasaw Creek, watch for ship traffic near the bridge.",
+   "where": "Chickasaw Creek at the Chickasaw/Chickasabogue Bridge, off the Mobile River",
+   "when": "Reported Dec 10, 2026, listed through Jan 1, 2028",
    "start": "2026-12-10",
    "end": "2028-01-02",
-   "auto": true,
    "feed_end": {
     "60197": "2028-01-01"
    },
@@ -881,14 +880,13 @@
    ],
    "cat": "Dredging",
    "sev": "med",
-   "title": "Dredging: Biloxi Channel",
-   "what": "NEW Coast Guard notice (plain-English summary coming). Coast Guard wording: Biloxi Channel - Dredge Staging Area --- From: 2026-12-11 To: 2027-05-25 --- A staging area for dredge equipment, vessels and pipeline will be located along the Biloxi Channel near the Beau Rivage Casino. Mariners are urged to transit the area with caution.",
-   "tip": "Read the official wording below. If you are not sure, call Coast Guard Sector Mobile at (251) 266-5888 or hail VHF 16.",
-   "where": "Biloxi Channel",
-   "when": "Dec 11, 2026 to May 26, 2027",
+   "title": "Dredge equipment staged in Biloxi Channel near Beau Rivage",
+   "what": "A staging area for dredge equipment, work boats and pipeline sits along the Biloxi Channel near the Beau Rivage Casino.",
+   "tip": "Go slow through the area and give the staged equipment and pipeline plenty of room.",
+   "where": "Biloxi Channel near the Beau Rivage Casino, Biloxi",
+   "when": "Dec 11, 2026 to May 25, 2027",
    "start": "2026-12-11",
    "end": "2027-05-27",
-   "auto": true,
    "feed_end": {
     "60274": "2027-05-26"
    },
