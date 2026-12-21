@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T08:17:08-06:00",
+ "generated_at": "2026-12-21T08:17:25-06:00",
  "source_week": {
   "week": 50,
   "year": 2026,
@@ -8,8 +8,8 @@
   "file": "lnm0850g2026.pdf",
   "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf"
  },
- "asOf": "2026-12-17",
- "feedUpdated": "Dec 17, 2026, about 8:15 AM CT",
+ "asOf": "2026-12-21",
+ "feedUpdated": "Dec 21, 2026, about 8:15 AM CT",
  "lnm": {
   "week": 50,
   "date": "2026-12-16",
@@ -798,143 +798,12 @@
    "newSinceLnm48": false
   },
   {
-   "llnr": 34065,
-   "name": "Pass Aux Herons Buoy 17",
-   "status": "temporary unlighted buoy in its place",
-   "reported": "2026-03-09",
-   "regions": [
-    "dauphin"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 6695,
-   "name": "Mobile Channel Light 82",
+   "llnr": 34400,
+   "name": "Cat Island Light 2",
    "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-04-22",
+   "reported": "2026-10-28",
    "regions": [
-    "mobile"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 8320,
-   "name": "Pascagoula River Light 10",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-05-06",
-   "regions": [
-    "horn",
-    "pasc",
-    "grand"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 8300,
-   "name": "Pascagoula River Daybeacon 5",
-   "status": "structure destroyed; temporary unlighted buoy in its place",
-   "reported": "2026-05-13",
-   "regions": [
-    "horn",
-    "pasc",
-    "grand"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 8130,
-   "name": "Pascagoula Channel Light 41",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-06-04",
-   "regions": [
-    "horn",
-    "pasc",
-    "grand"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 8175,
-   "name": "Pascagoula Channel Light 43",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-06-04",
-   "regions": [
-    "horn",
-    "pasc",
-    "grand"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 7485,
-   "name": "Dog River Channel Light 8",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-06-15",
-   "regions": [
-    "mobile"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 33095,
-   "name": "Pensacola-Mobile Lighted Buoy 2",
-   "status": "temporary lighted buoy in its place",
-   "reported": "2026-06-24",
-   "regions": [
-    "pensacola"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 34030,
-   "name": "Pass Aux Herons Buoy 13",
-   "status": "temporary unlighted buoy in its place",
-   "reported": "2026-06-25",
-   "regions": [
-    "dauphin"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 5315,
-   "name": "Bayou Chico Daybeacon 7",
-   "status": "structure destroyed; temporary unlighted buoy in its place",
-   "reported": "2026-07-13",
-   "regions": [
-    "pensacola"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 34080,
-   "name": "Pass Aux Herons Buoy 20",
-   "status": "temporary unlighted buoy in its place",
-   "reported": "2026-07-23",
-   "regions": [
-    "dauphin"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 8950,
-   "name": "Ocean Springs Channel Light 2",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-08-25",
-   "regions": [
-    "os",
-    "biloxi"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 8070,
-   "name": "Pascagoula Channel Wreck Light",
-   "status": "structure destroyed",
-   "reported": "2026-08-25",
-   "regions": [
-    "horn",
-    "pasc",
-    "grand"
+    "gulfport"
    ],
    "newSinceLnm48": false
   },
@@ -946,98 +815,6 @@
    "regions": [
     "os",
     "biloxi"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 5325,
-   "name": "Bayou Chico Light 10",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-08-27",
-   "regions": [
-    "pensacola"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 8405,
-   "name": "Bayou Casotte Channel D Range Front Light",
-   "status": "structure damaged",
-   "reported": "2026-08-28",
-   "regions": [
-    "horn",
-    "pasc"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 5680,
-   "name": "Escambia Bay Light 7",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-09-15",
-   "regions": [
-    "pensacola"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 4745,
-   "name": "Pensacola Bay Entrance Buoy 7",
-   "status": "buoy damaged",
-   "reported": "2026-09-16",
-   "regions": [
-    "pensacola"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 7170,
-   "name": "Dauphin Island Channel Daybeacon 4",
-   "status": "day marker damaged",
-   "reported": "2026-10-10",
-   "regions": [
-    "dauphin"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 7770,
-   "name": "Bayou Coden Daybeacon 1",
-   "status": "structure destroyed",
-   "reported": "2026-10-13",
-   "regions": [
-    "grand"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 34320,
-   "name": "Bayou La Batre Light 3",
-   "status": "structure destroyed",
-   "reported": "2026-10-13",
-   "regions": [
-    "horn",
-    "grand"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 4815,
-   "name": "Pensacola Bay Entrance Lighted Buoy 11",
-   "status": "light flashing the wrong pattern",
-   "reported": "2026-10-16",
-   "regions": [
-    "pensacola"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 5035,
-   "name": "Pensacola Bay Wreck Light WR2",
-   "status": "light is out",
-   "reported": "2026-10-16",
-   "regions": [
-    "pensacola"
    ],
    "newSinceLnm48": false
   },
@@ -1072,22 +849,13 @@
    "newSinceLnm48": false
   },
   {
-   "llnr": 34400,
-   "name": "Cat Island Light 2",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-10-28",
+   "llnr": 8405,
+   "name": "Bayou Casotte Channel D Range Front Light",
+   "status": "structure damaged",
+   "reported": "2026-08-28",
    "regions": [
-    "gulfport"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 33030,
-   "name": "Santa Rosa Sound Light 140",
-   "status": "structure destroyed",
-   "reported": "2026-10-29",
-   "regions": [
-    "pensacola"
+    "horn",
+    "pasc"
    ],
    "newSinceLnm48": false
   },
@@ -1104,6 +872,57 @@
    "newSinceLnm48": false
   },
   {
+   "llnr": 7770,
+   "name": "Bayou Coden Daybeacon 1",
+   "status": "structure destroyed",
+   "reported": "2026-10-13",
+   "regions": [
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34320,
+   "name": "Bayou La Batre Light 3",
+   "status": "structure destroyed",
+   "reported": "2026-10-13",
+   "regions": [
+    "horn",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5680,
+   "name": "Escambia Bay Light 7",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-09-15",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 33095,
+   "name": "Pensacola-Mobile Lighted Buoy 2",
+   "status": "temporary lighted buoy in its place",
+   "reported": "2026-06-24",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 6695,
+   "name": "Mobile Channel Light 82",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-04-22",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": false
+  },
+  {
    "llnr": 6300,
    "name": "Mobile Channel Lighted Buoy 30",
    "status": "light is out",
@@ -1114,23 +933,12 @@
    "newSinceLnm48": false
   },
   {
-   "llnr": 9410,
-   "name": "Big Lake Daybeacon 33",
-   "status": "structure destroyed; temporary unlighted buoy in its place",
-   "reported": "2026-11-16",
+   "llnr": 7170,
+   "name": "Dauphin Island Channel Daybeacon 4",
+   "status": "day marker damaged",
+   "reported": "2026-10-10",
    "regions": [
-    "biloxi",
-    "gulfport"
-   ],
-   "newSinceLnm48": false
-  },
-  {
-   "llnr": 6725,
-   "name": "Twelve Mile Island Light",
-   "status": "structure destroyed; temporary lighted buoy in its place",
-   "reported": "2026-11-18",
-   "regions": [
-    "mobile"
+    "dauphin"
    ],
    "newSinceLnm48": false
   },
@@ -1146,24 +954,194 @@
    "newSinceLnm48": false
   },
   {
-   "llnr": 6295,
-   "name": "Mobile Channel Lighted Buoy 29",
+   "llnr": 8175,
+   "name": "Pascagoula Channel Light 43",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-06-04",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8130,
+   "name": "Pascagoula Channel Light 41",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-06-04",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8070,
+   "name": "Pascagoula Channel Wreck Light",
+   "status": "structure destroyed",
+   "reported": "2026-08-25",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 9410,
+   "name": "Big Lake Daybeacon 33",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-11-16",
+   "regions": [
+    "biloxi",
+    "gulfport"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5315,
+   "name": "Bayou Chico Daybeacon 7",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-07-13",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5325,
+   "name": "Bayou Chico Light 10",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-08-27",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8950,
+   "name": "Ocean Springs Channel Light 2",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-08-25",
+   "regions": [
+    "os",
+    "biloxi"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8320,
+   "name": "Pascagoula River Light 10",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-05-06",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8300,
+   "name": "Pascagoula River Daybeacon 5",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
+   "reported": "2026-05-13",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 4745,
+   "name": "Pensacola Bay Entrance Buoy 7",
+   "status": "buoy damaged",
+   "reported": "2026-09-16",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 4815,
+   "name": "Pensacola Bay Entrance Lighted Buoy 11",
+   "status": "light flashing the wrong pattern",
+   "reported": "2026-10-16",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 5035,
+   "name": "Pensacola Bay Wreck Light WR2",
    "status": "light is out",
-   "reported": "2026-12-03",
+   "reported": "2026-10-16",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 33030,
+   "name": "Santa Rosa Sound Light 140",
+   "status": "structure destroyed",
+   "reported": "2026-10-29",
+   "regions": [
+    "pensacola"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 6725,
+   "name": "Twelve Mile Island Light",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-11-18",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 7485,
+   "name": "Dog River Channel Light 8",
+   "status": "structure destroyed; temporary lighted buoy in its place",
+   "reported": "2026-06-15",
+   "regions": [
+    "mobile"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34065,
+   "name": "Pass Aux Herons Buoy 17",
+   "status": "temporary unlighted buoy in its place",
+   "reported": "2026-03-09",
    "regions": [
     "dauphin"
    ],
    "newSinceLnm48": false
   },
   {
-   "llnr": 8190,
-   "name": "Pascagoula Channel Light 46",
-   "status": "light is out",
-   "reported": "2026-12-03",
+   "llnr": 34030,
+   "name": "Pass Aux Herons Buoy 13",
+   "status": "temporary unlighted buoy in its place",
+   "reported": "2026-06-25",
    "regions": [
-    "horn",
-    "pasc",
-    "grand"
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 34080,
+   "name": "Pass Aux Herons Buoy 20",
+   "status": "temporary unlighted buoy in its place",
+   "reported": "2026-07-23",
+   "regions": [
+    "dauphin"
    ],
    "newSinceLnm48": false
   },
@@ -1200,9 +1178,31 @@
    "newSinceLnm48": false
   },
   {
+   "llnr": 6295,
+   "name": "Mobile Channel Lighted Buoy 29",
+   "status": "light is out",
+   "reported": "2026-12-03",
+   "regions": [
+    "dauphin"
+   ],
+   "newSinceLnm48": false
+  },
+  {
+   "llnr": 8190,
+   "name": "Pascagoula Channel Light 46",
+   "status": "light is out",
+   "reported": "2026-12-03",
+   "regions": [
+    "horn",
+    "pasc",
+    "grand"
+   ],
+   "newSinceLnm48": false
+  },
+  {
    "llnr": 34530,
    "name": "Pass Marianne Daybeacon 8",
-   "status": "structure destroyed",
+   "status": "structure destroyed; temporary unlighted buoy in its place",
    "reported": "2026-12-16",
    "regions": [
     "bsl"
