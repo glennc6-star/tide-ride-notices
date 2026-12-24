@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T08:17:25-06:00",
+ "generated_at": "2026-12-24T08:13:20-06:00",
  "source_week": {
-  "week": 50,
+  "week": 51,
   "year": 2026,
-  "posted": "2026-12-16",
-  "file": "lnm0850g2026.pdf",
-  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf"
+  "posted": "2026-12-23",
+  "file": "lnm0851g2026.pdf",
+  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf"
  },
- "asOf": "2026-12-21",
- "feedUpdated": "Dec 21, 2026, about 8:15 AM CT",
+ "asOf": "2026-12-24",
+ "feedUpdated": "Dec 24, 2026, about 8:00 AM CT",
  "lnm": {
-  "week": 50,
-  "date": "2026-12-16",
-  "label": "LNM Week 50, Dec 16, 2026",
-  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+  "week": 51,
+  "date": "2026-12-23",
+  "label": "LNM Week 51, Dec 23, 2026",
+  "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
   "district": "Heartland (Gulf) District, formerly Eighth District"
  },
  "msiUrl": "https://navcen.uscg.gov/msi",
@@ -56,8 +56,8 @@
    },
    "id": "n1",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -89,8 +89,8 @@
    },
    "id": "n2",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -122,8 +122,8 @@
    },
    "id": "n3",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -152,8 +152,8 @@
    },
    "id": "n4",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -182,8 +182,8 @@
    },
    "id": "n5",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -212,8 +212,8 @@
    },
    "id": "n6",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -242,8 +242,8 @@
    },
    "id": "n7",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -275,8 +275,8 @@
    },
    "id": "n8",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -306,8 +306,8 @@
    },
    "id": "n9",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -336,8 +336,8 @@
    },
    "id": "n10",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -366,8 +366,8 @@
    },
    "id": "n11",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -396,8 +396,8 @@
    },
    "id": "n12",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -426,8 +426,8 @@
    },
    "id": "n13",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -456,8 +456,8 @@
    },
    "id": "n14",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -489,8 +489,8 @@
    },
    "id": "n15",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -521,8 +521,8 @@
    },
    "id": "n16",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -551,8 +551,8 @@
    },
    "id": "n17",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -581,8 +581,8 @@
    },
    "id": "n18",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -611,8 +611,8 @@
    },
    "id": "n19",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -643,8 +643,8 @@
    },
    "id": "n20",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -674,8 +674,8 @@
    },
    "id": "n21",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -704,8 +704,8 @@
    },
    "id": "n22",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -734,8 +734,8 @@
    },
    "id": "n23",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
@@ -766,8 +766,8 @@
    },
    "id": "n24",
    "src": {
-    "label": "USCG Local Notice to Mariners, Week 50 (Dec 16, 2026)",
-    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0850g2026.pdf",
+    "label": "USCG Local Notice to Mariners, Week 51 (Dec 23, 2026)",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/lnms/lnm0851g2026.pdf",
     "inLnm48": true,
     "inLnm": true
    },
